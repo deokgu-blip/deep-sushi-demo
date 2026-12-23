@@ -16,5 +16,22 @@
     {"id": "poison", "name": "독 작살촉", "bonus": 3, "effect": "poison", "chance": 1, "weight": 3},
     {"id": "shock", "name": "전기 작살촉", "bonus": 2, "effect": "stun", "chance": 0.65, "weight": 3},
     {"id": "sleep", "name": "수면 작살촉", "bonus": 0, "effect": "sleep", "chance": 0.45, "weight": 2}
-  ]
+  ],
+  "mats": [
+    {"id": "iron", "name": "고철", "weight": 5},
+    {"id": "rope", "name": "밧줄", "weight": 4},
+    {"id": "wood", "name": "나무", "weight": 4},
+    {"id": "copper", "name": "구리", "weight": 2}
+  ],
+  "craft": [
+    {"id": "bat", "prints": 1, "gold": 90, "mats": {"wood": 3}},
+    {"id": "sabre", "prints": 2, "gold": 380, "mats": {"iron": 4, "copper": 1}},
+    {"id": "rifle", "prints": 2, "gold": 180, "mats": {"iron": 3, "rope": 1}},
+    {"id": "net", "prints": 2, "gold": 240, "mats": {"rope": 4, "iron": 1}},
+    {"id": "dart", "prints": 2, "gold": 260, "mats": {"copper": 2, "rope": 2}},
+    {"id": "shotgun", "prints": 3, "gold": 320, "mats": {"iron": 4, "wood": 2}},
+    {"id": "sniper", "prints": 2, "gold": 700, "mats": {"iron": 5, "copper": 3}}
+  ],
+  "maxLv": 5,
+  "lvDamage": 0.22
 }

@@ -419,8 +419,8 @@
   {
    "id": "data-gear",
    "path": "data/gear.json",
-   "bytes": 1111,
-   "sha256": "50b6989aceda8788ed844554179b9d5af2a78e13678e0cbb3355896dd9e61f7f",
+   "bytes": 1637,
+   "sha256": "7717ca36e94535e5a5781732c93fc05c75b9128c3aac5476bec30f010884f71b",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -441,6 +441,14 @@
    "generatedBy": "data"
   },
   {
+   "id": "data-quests",
+   "path": "data/quests.json",
+   "bytes": 2490,
+   "sha256": "43de11924f2499ce4f3ca10ba691a26ff4661da6a5a8f3e41ce40322f3e19b41",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
    "id": "data-species",
    "path": "data/species.json",
    "bytes": 6885,
@@ -451,40 +459,40 @@
   {
    "id": "data-weapons",
    "path": "data/weapons.json",
-   "bytes": 1750,
-   "sha256": "9b1958cff5e6ebf40c9b492969558defef44ea030ecb6bcf249a0addfe2f857f",
+   "bytes": 2568,
+   "sha256": "ea784fd79c11427d4d65012a1d253cda687390ac75416c13a380f8f62e3412dc",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 54744,
-   "sha256": "9bff67df92a3371ff975e037e171d9e16febcd62c015f541d0e6b3a52a51e178",
+   "bytes": 55576,
+   "sha256": "157e35cdcd00e349e24fefa95835cdcfcbe06d5a5268c795ea2ea0f8a77975f8",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 61168,
-   "sha256": "c161a2db732650b6f8cfbd0fd482ecc9c7b538d89d4c6618abe473032f93d250",
+   "bytes": 62220,
+   "sha256": "d9997739dab56f190c0ac85b5f66b2ba06cdb76edd0388d38fee3901b02f0764",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 61332,
-   "sha256": "59da4bbc771ee9153970694ed82629df46ef2b02a4c9930abefc5e224c08fb63",
+   "bytes": 62288,
+   "sha256": "e496fe1caf5e201a9df7d5db5c727da8bb79b92b1dfd18ccb68126d948173603",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 61708,
-   "sha256": "be7f8ce4d41fbfe16eb6763acd87fd7120c94b95217a55c0870e01f8d2779f28",
+   "bytes": 62736,
+   "sha256": "49751349524ab47ca0e951d436d3a50dacfef5b91e6af53f729b06ce0d564b87",
    "source": "fonts",
    "generatedBy": "fonts"
   },
@@ -1907,6 +1915,56 @@
    "height": 200
   },
   {
+   "id": "ui-gear-bag",
+   "path": "ui/gear-bag.webp",
+   "bytes": 18636,
+   "sha256": "bc75a4a741ef9d24878b928d44057a477aebd0c2fedd94b6bdeb9cea5a975e9d",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 200
+  },
+  {
+   "id": "ui-gear-fins",
+   "path": "ui/gear-fins.webp",
+   "bytes": 8240,
+   "sha256": "d4caebb7e1ac924fa39de4c355ef89740648ed05872572ee177a7ca7f1190197",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 220
+  },
+  {
+   "id": "ui-gear-lamp",
+   "path": "ui/gear-lamp.webp",
+   "bytes": 7508,
+   "sha256": "0c5a74913d8292b713f3e0c4af48c455bce326f693699c4256453db293195f4f",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 300,
+   "height": 200
+  },
+  {
+   "id": "ui-gear-suit",
+   "path": "ui/gear-suit.webp",
+   "bytes": 7600,
+   "sha256": "5826b4f1f9181941d1e0f670eb818d31acd2e73195cb32e53040f59deab5e825",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 240
+  },
+  {
+   "id": "ui-gear-tank",
+   "path": "ui/gear-tank.webp",
+   "bytes": 7150,
+   "sha256": "57bbf8755593ed2e43856cb53155fe69d55aeeb97d43408d5ac6921784945afd",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 300,
+   "height": 200
+  },
+  {
    "id": "ui-item-ammo",
    "path": "ui/item-ammo.webp",
    "bytes": 4676,
@@ -2054,6 +2112,46 @@
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-mat-copper",
+   "path": "ui/mat-copper.webp",
+   "bytes": 14818,
+   "sha256": "c1ed3859327c2a6ae23293f5a1a838e885cf673489f75f510497e089b28986b3",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 200
+  },
+  {
+   "id": "ui-mat-iron",
+   "path": "ui/mat-iron.webp",
+   "bytes": 9254,
+   "sha256": "20396494a147a0c24c7d4a273ec73a031d72d8a904c19f70fdea7c93b55c2a82",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 200
+  },
+  {
+   "id": "ui-mat-rope",
+   "path": "ui/mat-rope.webp",
+   "bytes": 9110,
+   "sha256": "0e89f11ad5ba488efec5b335612d5a3aad1254494f84bb66cce783874c8b7738",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 240,
+   "height": 200
+  },
+  {
+   "id": "ui-mat-wood",
+   "path": "ui/mat-wood.webp",
+   "bytes": 5432,
+   "sha256": "42ba2a3b74d2b9a1374acbb3e8f1daaf4d2dc04f53f82e245f8f926e5eb9bed9",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 260,
    "height": 180
   },
   {
