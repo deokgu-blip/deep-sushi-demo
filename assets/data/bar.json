@@ -1,0 +1,75 @@
+{
+ "openSec": 180,
+ "maxLv": 10,
+ "lvPlates": [
+  3,
+  5,
+  8,
+  12,
+  17,
+  23,
+  30,
+  38,
+  47
+ ],
+ "lvPrice": 0.16,
+ "lvTaste": 14,
+ "cookSpeed": 1.5,
+ "passSlots": 3,
+ "wasabiMax": 14,
+ "wasabiStart": 10,
+ "grindPerSec": 5,
+ "teaPrice": 4,
+ "teaChance": 0.34,
+ "pourLine": [
+  0.7,
+  0.86
+ ],
+ "pourPerSec": 0.46,
+ "patienceSec": [
+  42,
+  58
+ ],
+ "moreChance": 0.55,
+ "walkMps": 2.5,
+ "runMps": 4.3,
+ "staminaPerSec": 27,
+ "restPerSec": 19,
+ "ranks": [
+  {
+   "name": "동",
+   "served": 0,
+   "taste": 0,
+   "guests": 12,
+   "slots": 4
+  },
+  {
+   "name": "은",
+   "served": 40,
+   "taste": 60,
+   "guests": 16,
+   "slots": 4
+  },
+  {
+   "name": "금",
+   "served": 120,
+   "taste": 180,
+   "guests": 21,
+   "slots": 5
+  },
+  {
+   "name": "백금",
+   "served": 260,
+   "taste": 380,
+   "guests": 27,
+   "slots": 5
+  },
+  {
+   "name": "다이아",
+   "served": 520,
+   "taste": 700,
+   "guests": 33,
+   "slots": 6
+  }
+ ]
+}
