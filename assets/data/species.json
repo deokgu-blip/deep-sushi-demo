@@ -19,7 +19,11 @@
     {"id": "glowjelly", "model": "glowjelly", "name": "야광해파리", "lenM": [0.5, 0.9], "hp": 18, "topM": 56, "bottomM": 108, "groups": 18, "school": [3, 8], "stingSec": 8, "kg": 1.4, "habitat": "open", "size": "small", "spreadM": 3.2, "speed": 0.12, "flee": 0.25, "fleeM": 0, "wanderM": 5, "girth": 0.36, "sellPerKg": 34}
   ],
   "gather": [
+    {"id": "abalone", "layer": "abalone", "name": "전복", "kg": 0.4, "reachM": 2.1, "act": "pry", "sec": 1.8, "sellPerKg": 70},
+    {"id": "conch", "layer": "conch", "name": "소라", "kg": 0.3, "reachM": 2.0, "act": "pick", "sec": 0.9, "sellPerKg": 26},
+    {"id": "clam", "layer": "clam", "name": "대합", "kg": 0.3, "reachM": 2.0, "act": "dig", "sec": 2.0, "sellPerKg": 30, "pearl": 0.12},
     {"id": "urchin", "layer": "urchin", "name": "성게", "kg": 0.3, "reachM": 1.9, "act": "pick", "sec": 1.2},
-    {"id": "kelp", "layer": "kelp", "name": "다시마", "kg": 0.2, "reachM": 2.2, "act": "cut", "sec": 1.9, "tallM": 6}
+    {"id": "miyeok", "layer": "miyeok", "name": "미역", "kg": 0.25, "reachM": 2.1, "act": "cut", "sec": 1.3, "sellPerKg": 14},
+    {"id": "kelp", "layer": "kelp", "name": "다시마", "kg": 0.4, "reachM": 2.2, "act": "cut", "sec": 1.9, "tallM": 6, "sellPerKg": 16}
   ]
 }

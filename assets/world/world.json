@@ -79,6 +79,26 @@
    "offset": 718330,
    "count": 670,
    "variants": 2
+  },
+  "abalone": {
+   "offset": 725030,
+   "count": 103,
+   "variants": 1
+  },
+  "conch": {
+   "offset": 726060,
+   "count": 143,
+   "variants": 1
+  },
+  "clam": {
+   "offset": 727490,
+   "count": 229,
+   "variants": 1
+  },
+  "miyeok": {
+   "offset": 729780,
+   "count": 235,
+   "variants": 2
   }
  },
  "quant": [

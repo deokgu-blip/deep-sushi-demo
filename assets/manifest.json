@@ -321,6 +321,22 @@
    "generatedBy": "audio"
   },
   {
+   "id": "data-arms-chef",
+   "path": "data/arms-chef.json",
+   "bytes": 2249,
+   "sha256": "d40e18f943c7da506e6ffa24140543a55846c4ec47cbdc348fe72dee4669010f",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-arms",
+   "path": "data/arms.json",
+   "bytes": 2243,
+   "sha256": "8f86663a721adf700a6bce42d8fe675185d7816dfc1bf6cff8a6f9f6debd9048",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
    "id": "data-colliders",
    "path": "data/colliders.json",
    "bytes": 66444,
@@ -348,7 +364,7 @@
    "id": "data-holds",
    "path": "data/holds.json",
    "bytes": 1269,
-   "sha256": "22043a843592cad4457031064c8dc0e6d6415aaead16cc0470d093fc2abd7b48",
+   "sha256": "e5abc807ddd279271d43e2ddb81ed70f0a40213ff2fe51931e0845477f302a20",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -363,8 +379,8 @@
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 5438,
-   "sha256": "92312b9d9c717d3518ab6328dc43241c2be9fcbff3ed41282a14c49604bd4bac",
+   "bytes": 5980,
+   "sha256": "ba3d545de81520bf5a84b05a3392f3fea2d398fafc361783df3698c469703952",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -379,34 +395,50 @@
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 49580,
-   "sha256": "c43d9f13451c43c5c13d1315f0181d614cbf75736add7a9a11b6d52aeeb17def",
+   "bytes": 50596,
+   "sha256": "05832b6c10e471ab3bd54523a5b18a3cefde2548b24dae179538fd1afd399175",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 55164,
-   "sha256": "e562d7500999426cd17e2231c71abe3ee8cc798a72a7431003e009a17395bb45",
+   "bytes": 56292,
+   "sha256": "59879e51015e8b2e25cca1cebd0ff3b8927c35ba67dcb2dd526daa4fd8211d1a",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 55224,
-   "sha256": "0e0783ad6976947c0a2206a14995c9adbd9b48e7e5e3881a069674359a470ae6",
+   "bytes": 56328,
+   "sha256": "54117757f623cdac42a97f75cdafa7d07ed6492510e4804f145196a26e172b3d",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 55504,
-   "sha256": "b0a283a5ee480c438a406a50b1ef06bd7a105fd999b260f91d7a8cf8ed4e8d95",
+   "bytes": 56396,
+   "sha256": "93f209c8001304d43af598d4ada792988313651d871dc38ba24d2ed6f05347c1",
    "source": "fonts",
    "generatedBy": "fonts"
+  },
+  {
+   "id": "models-arms-chef",
+   "path": "models/arms-chef.bin",
+   "bytes": 303402,
+   "sha256": "38d017bc04a260e6ada85ff133a291f0dcc8ddb72ba0211df586b15b1460f47f",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-arms",
+   "path": "models/arms.bin",
+   "bytes": 260236,
+   "sha256": "7688b41a3232c834cf126967bebb2ff17961994c21b7805e324c8c2b5bc05656",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
   },
   {
    "id": "models-fish",
@@ -435,56 +467,48 @@
   {
    "id": "models-guest0",
    "path": "models/guest0.glb",
-   "bytes": 701216,
-   "sha256": "5d028c2b7410cdbb728193c67bcb95fbaccce53bbc7f8c3f6486d9281ba7c9d5",
+   "bytes": 661812,
+   "sha256": "a068485eba0ff923a7919f14db37bf86a9274da93244ab74dc099b1d4d1ce98f",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-guest1",
    "path": "models/guest1.glb",
-   "bytes": 630976,
-   "sha256": "e5d8d9e09eedc8db998fb9119f031caff014adc4e3f7f61b111e6d70fd406d21",
+   "bytes": 631372,
+   "sha256": "05f5be66c6a6f07a0c298b8d6b8b7596d47b9781421d6f2db5362572b36d9cec",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-guest2",
    "path": "models/guest2.glb",
-   "bytes": 786680,
-   "sha256": "fd374314eb47cbb8633187a0fa02e75aa1cc0b4358d233c206ecd26d7e0278dc",
+   "bytes": 785960,
+   "sha256": "ccfd0ca49d1faaedfb36b651a191b980235fa717238ffa7b1d2d383823860858",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-guest3",
    "path": "models/guest3.glb",
-   "bytes": 586932,
-   "sha256": "cdc14306d5a7e812c819dd20a68b9dab8ef6383dbbb3d3b6f609da7fc52fc395",
+   "bytes": 586576,
+   "sha256": "aa6c6e235d9e2364e14cdff48d754e507df570d656d26f85305aff0073b51cd1",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-guest4",
    "path": "models/guest4.glb",
-   "bytes": 942600,
-   "sha256": "3f195eb4075d06f0f6e59da2d3f6d073fc63e1b48959f549125c47f7a32f6405",
+   "bytes": 943804,
+   "sha256": "9bd06108e16310ed7084212e6459a915b6e3c2004a00c105f5f9ee005d7d587b",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-guest5",
    "path": "models/guest5.glb",
-   "bytes": 820920,
-   "sha256": "9c2eb9833cc14f5ed4277c2212265ee3a47dd5e9e03d5d75c10fe7c059243629",
-   "source": "pipeline/blender/",
-   "generatedBy": "models"
-  },
-  {
-   "id": "models-hands",
-   "path": "models/hands.glb",
-   "bytes": 177008,
-   "sha256": "a231869efe84a6892700594569747cee1d551d67c31281df7f19ac0f3a1b9a57",
+   "bytes": 820496,
+   "sha256": "b687130af5d358b2d840271dcf67a0656cd8e76f1a923c2db4cdb417dc70f6fb",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -509,6 +533,14 @@
    "path": "models/props.glb",
    "bytes": 2239084,
    "sha256": "10a599a8c38040e8289ece3e1b2a5d11e4c995ce10d3dc5cb0b3676d1b65a297",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-shore",
+   "path": "models/shore.glb",
+   "bytes": 220116,
+   "sha256": "8bbd67a751b539cbb0a94e2fc523deb3a05d8e9a548e80746e24c516dda9552f",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -1111,6 +1143,26 @@
    "height": 1024
   },
   {
+   "id": "textures-hand-skin-a",
+   "path": "textures/hand-skin-a.webp",
+   "bytes": 57310,
+   "sha256": "da0e3542f09e864e4a1f82192f9d9eb782c4c16841a1656de72cf64f8df36670",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1790
+  },
+  {
+   "id": "textures-hand-skin-b",
+   "path": "textures/hand-skin-b.webp",
+   "bytes": 221398,
+   "sha256": "59280a93122df226da54a3a687e2a639ff2fb30a49eea20f0c1be69e86c2e5b8",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1790
+  },
+  {
    "id": "textures-kitchen-env",
    "path": "textures/kitchen-env.webp",
    "bytes": 306432,
@@ -1243,8 +1295,8 @@
   {
    "id": "ui-fish-abalone",
    "path": "ui/fish-abalone.webp",
-   "bytes": 7976,
-   "sha256": "b1767a8d65149a9fce8fe72d33e6963637a19c0a379534352a60d2bbf552c80c",
+   "bytes": 8558,
+   "sha256": "2636a4c6c7fa1a315af6f3369d035f821d478dee0dd067790f04b28bfff89ff1",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 320,
@@ -1283,8 +1335,8 @@
   {
    "id": "ui-fish-clam",
    "path": "ui/fish-clam.webp",
-   "bytes": 8322,
-   "sha256": "93d8901435dec9b0df90ba8ef503fa6d50146892fae315a6631b7129f59d46f8",
+   "bytes": 7064,
+   "sha256": "04fbac5a3a7a5b24a859f6a52955f32be8a7af84fed7a81e28339a486ace7f3b",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 320,
@@ -1303,8 +1355,8 @@
   {
    "id": "ui-fish-conch",
    "path": "ui/fish-conch.webp",
-   "bytes": 7136,
-   "sha256": "d2de76e88e9c8f43f4f10c882125492c84bff9d746acc5389d2d1c0a04f8e8df",
+   "bytes": 7058,
+   "sha256": "e5ccf2a74abc3c672a6c2d31ee93c0270fea63ff3c0b1358d2240ffcbcdb84b5",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 320,
@@ -1375,6 +1427,16 @@
    "path": "ui/fish-manta.webp",
    "bytes": 6810,
    "sha256": "668c62ae310075fc7bdca047262c5d40c3b22f3855f946bddb54be44ee5f4854",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-miyeok",
+   "path": "ui/fish-miyeok.webp",
+   "bytes": 9066,
+   "sha256": "4a3e8d82ac11523c36fb9ad666bc1c973bd26bf9211b8495b3f5df57c40af61f",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 320,
@@ -1551,6 +1613,16 @@
    "height": 180
   },
   {
+   "id": "ui-item-pearl",
+   "path": "ui/item-pearl.webp",
+   "bytes": 3552,
+   "sha256": "ded9fd5df6d94e638da2af5ee114d8681c6906c835a805f744e4dccce746e97b",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
    "id": "ui-item-rifle",
    "path": "ui/item-rifle.webp",
    "bytes": 9172,
@@ -1651,8 +1723,8 @@
   {
    "id": "world-placements",
    "path": "world/placements.bin",
-   "bytes": 1257783,
-   "sha256": "2f878eea62deea2cd0482a4f36601c36fd9e6280f3c5b5a0e9334731e27079b1",
+   "bytes": 1269356,
+   "sha256": "a5b80b074bd9a28ba3dc1c9b1e6bac4eb320278e35c787dedafa1896613dbae0",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   },
@@ -1667,8 +1739,8 @@
   {
    "id": "world-world",
    "path": "world/world.json",
-   "bytes": 1354,
-   "sha256": "dbfbf2ae82a4d921231df3ec7aa4651bcb54d1ff6f3c88e1660ae81bb33fb393",
+   "bytes": 1648,
+   "sha256": "f684ab914a7426167f4a9415965e60170fd20a6d2d684cd566bb5b34e4a3eedf",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   }
