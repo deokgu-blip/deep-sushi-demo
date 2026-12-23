@@ -41,6 +41,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-clank",
+   "path": "audio/clank.m4a",
+   "bytes": 7254,
+   "sha256": "d8e0f95bc9484db6d4a8669b49ad289260f206abdb4f0b4879458d30aaf129bb",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-coin",
    "path": "audio/coin.m4a",
    "bytes": 8061,
@@ -49,10 +57,74 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-creak",
+   "path": "audio/creak.m4a",
+   "bytes": 3675,
+   "sha256": "54656bd3e693071c936bc52ec7818fea23149968ac6fc104290a098391ad4f65",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-crit",
+   "path": "audio/crit.m4a",
+   "bytes": 5869,
+   "sha256": "1e1f0f3b4a785902469d7e252a59e9117f56501f63e02a6877dc4cadafab37a7",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-dash",
+   "path": "audio/dash.m4a",
+   "bytes": 5998,
+   "sha256": "42de8eb33e8e5e1c2622a2ea40ad624426e122ccfd753a76bc4c7537022068c1",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-dig",
+   "path": "audio/dig.m4a",
+   "bytes": 3596,
+   "sha256": "fb854c69d73d8b501055da72c577047201d033a959b01a8b77e3ae31529bf863",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-discover",
+   "path": "audio/discover.m4a",
+   "bytes": 47913,
+   "sha256": "5a0f7f2f1750257b87cca3d2e3929a15b994a23748c98b47b1c09dc0d832da61",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-dodge",
+   "path": "audio/dodge.m4a",
+   "bytes": 7518,
+   "sha256": "3f51acc2df9cca1dd77bfa509a6e4bf91feca022371fffce7e564418af9f8854",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-door",
    "path": "audio/door.m4a",
    "bytes": 20003,
    "sha256": "19d8b8951cc9208ed5b58d85422ebe06db346909b7a7dcc37de402722668b54a",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-empty",
+   "path": "audio/empty.m4a",
+   "bytes": 2040,
+   "sha256": "14b15a89d8dd55015334956dfe85fd0618b37541e7a83cf643d9ef8896d35fbe",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-gun",
+   "path": "audio/gun.m4a",
+   "bytes": 13615,
+   "sha256": "db18e7fd13f4a4df371efda36b8b602a17b01b0673a1642c1caeb3d10f3b669d",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -81,6 +153,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-kill",
+   "path": "audio/kill.m4a",
+   "bytes": 11429,
+   "sha256": "d9362026b9e6868ae72e36c7bdcd82eabcb8ac22c6b864215c2ece13bd48c7a6",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-music-sea",
    "path": "audio/music-sea.m4a",
    "bytes": 781792,
@@ -93,6 +173,22 @@
    "path": "audio/music-shop.m4a",
    "bytes": 561186,
    "sha256": "e00d2ecc5eeff92ec2ae09c41922032305fd84e29d9598d25ee27c9fdd9bd324",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-net",
+   "path": "audio/net.m4a",
+   "bytes": 8652,
+   "sha256": "0cf2790fb8fecdcddf8204125d2faef0721b1773d83c981fb674ecf34735ad6e",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-open",
+   "path": "audio/open.m4a",
+   "bytes": 10376,
+   "sha256": "3736e3cc35a4c836d85e0ffa77568974ba64f35a2bbfcdeac4a47dd1dca6feee",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -113,6 +209,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-reel-tick",
+   "path": "audio/reel-tick.m4a",
+   "bytes": 1519,
+   "sha256": "ba3bef887d8d49ecf9c99a679ec8e8ba22900363b75090263446d4e32c315472",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-reel",
    "path": "audio/reel.m4a",
    "bytes": 7756,
@@ -125,6 +229,22 @@
    "path": "audio/rice.m4a",
    "bytes": 2622,
    "sha256": "9fe8fb6e9cd6a37b46936ac35670a7c5598bd0d3985d887ef39c8d19c92a4ea8",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-saw",
+   "path": "audio/saw.m4a",
+   "bytes": 3394,
+   "sha256": "861649354a77139694a10696bf3311dedaeb6e71d6e360bcd69b99b8f8266f02",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-scrape",
+   "path": "audio/scrape.m4a",
+   "bytes": 2883,
+   "sha256": "9add6dcbc460745234bf51b718e3d7a79118570b0111297c5387a7a2a3233026",
    "source": "pipeline/audio.py",
    "generatedBy": "audio"
   },
@@ -177,6 +297,22 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-swing",
+   "path": "audio/swing.m4a",
+   "bytes": 4127,
+   "sha256": "fbb922b40f9cfb2a8639bdd224780e4bcde2834090efebe6a2fab59cbfdafbf6",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-warn",
+   "path": "audio/warn.m4a",
+   "bytes": 12332,
+   "sha256": "1e99b7972b36cfc7ff0777b53e0f4405fdccbc809199f169c0d988dbfd404d72",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-wrong",
    "path": "audio/wrong.m4a",
    "bytes": 2905,
@@ -203,48 +339,72 @@
   {
    "id": "data-gear",
    "path": "data/gear.json",
-   "bytes": 1148,
-   "sha256": "285c85f9499add0ee21fd2a915439cada8df74f0211ad8e4f8d3f5089837de53",
+   "bytes": 1111,
+   "sha256": "50b6989aceda8788ed844554179b9d5af2a78e13678e0cbb3355896dd9e61f7f",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-holds",
+   "path": "data/holds.json",
+   "bytes": 1269,
+   "sha256": "22043a843592cad4457031064c8dc0e6d6415aaead16cc0470d093fc2abd7b48",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-landmarks",
    "path": "data/landmarks.json",
-   "bytes": 1241,
-   "sha256": "df51ea9c6939f3f757e9d93346e6cb79beccb850a16ea3766a65f1709fcadfdd",
+   "bytes": 1707,
+   "sha256": "2c4a64c870ce75482c4b34afcf3fe2edb9aa6640b9828e4d79363cbcba75292a",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 4425,
-   "sha256": "b969795c4d7aae10286e146beef9b1bbbb9478f66372747ee898ff6de4451ef3",
+   "bytes": 4784,
+   "sha256": "095f93502bda39de277c6ba488bf9c27e7744d5a3f570667a1014a18632b9f53",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
+   "id": "data-weapons",
+   "path": "data/weapons.json",
+   "bytes": 1750,
+   "sha256": "9b1958cff5e6ebf40c9b492969558defef44ea030ecb6bcf249a0addfe2f857f",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "fonts-dohyeon",
+   "path": "fonts/dohyeon.woff2",
+   "bytes": 49672,
+   "sha256": "64f85c053fa17b8171173b1a8f2ceeacc7f9bfd2460d6f6d97f1033378ff230f",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 51104,
-   "sha256": "8774e1caa22a8795d59a3f14b024dc5f7ff80f1d99b0188dae3a3c34bad5fec6",
+   "bytes": 55120,
+   "sha256": "8edbecb4a5e36e5132f08415563382cca6b26542cbdb5b1fe4fa6763f99e7869",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 51116,
-   "sha256": "05185ef725f1465cf439cb94b109150b703e7c2052c833e6193adf0e42057bb8",
+   "bytes": 55064,
+   "sha256": "36118f9209306fdffd78a3a071560ea7972ae46bddc94d93ed728ae18e583b47",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 51368,
-   "sha256": "94160df19d24837388c941450ddc1b3ddc75110d64469bbe7797d37bc9111d9e",
+   "bytes": 55340,
+   "sha256": "6bb16592a73a9f4b509d18cb55a91bd7b24c06858ce5f05bb67da5e69f8516b4",
    "source": "fonts",
    "generatedBy": "fonts"
   },
@@ -267,8 +427,8 @@
   {
    "id": "models-gear",
    "path": "models/gear.glb",
-   "bytes": 751628,
-   "sha256": "f6103c6af46b7a7acb27d41fb6fa5c4d370082c01475f705929c2a71ab904038",
+   "bytes": 1386632,
+   "sha256": "5ea044fe8dc7bff6415ae592c397aa405f59d1b3c4fed67515d79523a4cefad7",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -323,8 +483,8 @@
   {
    "id": "models-hands",
    "path": "models/hands.glb",
-   "bytes": 177076,
-   "sha256": "5b4b31a43f0f5ba8a209fc74b92bc901e6ea17db41587230b63f2f4e933ed0a0",
+   "bytes": 177008,
+   "sha256": "a231869efe84a6892700594569747cee1d551d67c31281df7f19ac0f3a1b9a57",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -333,6 +493,14 @@
    "path": "models/kitchen.glb",
    "bytes": 800556,
    "sha256": "f4a01e21e8dc5ed12b0fd27ad97b85f9680d797cddb9db311e972d5c4c963cbd",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-loot",
+   "path": "models/loot.glb",
+   "bytes": 1607260,
+   "sha256": "defaba7ba87d277ba54821ceabd41ab05c1c55069aa9511138b734e7220533af",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -1071,6 +1239,386 @@
    "generatedBy": "textures",
    "width": 1024,
    "height": 1024
+  },
+  {
+   "id": "ui-fish-abalone",
+   "path": "ui/fish-abalone.webp",
+   "bytes": 7976,
+   "sha256": "b1767a8d65149a9fce8fe72d33e6963637a19c0a379534352a60d2bbf552c80c",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-alfonsino",
+   "path": "ui/fish-alfonsino.webp",
+   "bytes": 11262,
+   "sha256": "3d5fc7a5046fcb2a8c93c92057931bf3be4d2d0af3da10c819f9b496e13d2606",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-angler",
+   "path": "ui/fish-angler.webp",
+   "bytes": 11390,
+   "sha256": "2d99c43f8be406dc77b1d9c6aabcd9fd3240d40d6214f573ed7ada90c15ee8cf",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-butterfly",
+   "path": "ui/fish-butterfly.webp",
+   "bytes": 13382,
+   "sha256": "52c6876e87d3142c17bc58a316439769c0d6dc9bd3f1e4ff126037d1af6ba576",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-clam",
+   "path": "ui/fish-clam.webp",
+   "bytes": 8322,
+   "sha256": "93d8901435dec9b0df90ba8ef503fa6d50146892fae315a6631b7129f59d46f8",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-clown",
+   "path": "ui/fish-clown.webp",
+   "bytes": 12134,
+   "sha256": "ffcd8d26b40d82f3bced5d1e24a01ba5a780da655895295ba31b4729f5716563",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-conch",
+   "path": "ui/fish-conch.webp",
+   "bytes": 7136,
+   "sha256": "d2de76e88e9c8f43f4f10c882125492c84bff9d746acc5389d2d1c0a04f8e8df",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-crab",
+   "path": "ui/fish-crab.webp",
+   "bytes": 16538,
+   "sha256": "d6bddc4cba5dc9f6e1031d8a2baf1f71b8d91c82687b717bfe6dd8fb1021f7ab",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-damsel",
+   "path": "ui/fish-damsel.webp",
+   "bytes": 13628,
+   "sha256": "4f943bc0fe1d08cfc2c445a587ec569772122b366fbf997d0b615709a7b91ec3",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-kelp",
+   "path": "ui/fish-kelp.webp",
+   "bytes": 16688,
+   "sha256": "35d96ee0ae77ba27d6f7de10792263618f5f059022c96626082ba2e809647e8b",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-mackerel",
+   "path": "ui/fish-mackerel.webp",
+   "bytes": 8048,
+   "sha256": "3f4a68aefacb6d9d02dc33ae9552fe3db176d8cb0d4d4d5d6210ccbca98e3c98",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-manta",
+   "path": "ui/fish-manta.webp",
+   "bytes": 6810,
+   "sha256": "668c62ae310075fc7bdca047262c5d40c3b22f3855f946bddb54be44ee5f4854",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-salmon",
+   "path": "ui/fish-salmon.webp",
+   "bytes": 8440,
+   "sha256": "feb87179327927a88e03104e1245d25193aaed8324628fa11409b398b6e062fb",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-seabream",
+   "path": "ui/fish-seabream.webp",
+   "bytes": 12832,
+   "sha256": "c2f5e2b3c425adf5e6bf77fdce54a0075fbd462cbb70915e01e30aff50024d4d",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-shark",
+   "path": "ui/fish-shark.webp",
+   "bytes": 7098,
+   "sha256": "5cdd0a51263f87a94e5928e91ec89e1e9ad3f2c22eb8cd1f385c4212b5e73787",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-squid",
+   "path": "ui/fish-squid.webp",
+   "bytes": 6998,
+   "sha256": "65e9dbcab8162f9d77577cea665c607a56fd0e39bd87229b53b54c78bd4ca80c",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-tuna",
+   "path": "ui/fish-tuna.webp",
+   "bytes": 10476,
+   "sha256": "eb9956baa8c5ad6991c74e1ec91c3db373aead2385b9ffab804cbab1fb381f24",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-turtle",
+   "path": "ui/fish-turtle.webp",
+   "bytes": 13648,
+   "sha256": "d4450d7b98b78894a91484a9e736c0b55a6a815665944c326b0b6674b85c5635",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-urchin",
+   "path": "ui/fish-urchin.webp",
+   "bytes": 22698,
+   "sha256": "c97ade76241dc7e152fd3003dc28ea5e0f151105a5b27e7be5f1f937e315a7ed",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-yellowtail",
+   "path": "ui/fish-yellowtail.webp",
+   "bytes": 9224,
+   "sha256": "de142c5a52bacdde55ef1d5fa4345522e688a5eab12ef85931e9936cc426d912",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-ammo",
+   "path": "ui/item-ammo.webp",
+   "bytes": 4676,
+   "sha256": "07b02a0a958ddd45b8fb96033f7102705a2bc44814ccdf840f1e9a97b982152c",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-item-bat",
+   "path": "ui/item-bat.webp",
+   "bytes": 5922,
+   "sha256": "d1b3b59d739e626db12f5c9ec8ce0b7d8a4118edaeaae7278b68e7e47b2fcd75",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-bitchang",
+   "path": "ui/item-bitchang.webp",
+   "bytes": 5650,
+   "sha256": "098d706b8daa7b2802febf63f3d34ede4c72b92970d7b07cf3d2f90e9251f272",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-dart",
+   "path": "ui/item-dart.webp",
+   "bytes": 9122,
+   "sha256": "a19d5d6ac60dc8b44f927e4a013f9e9621f3f0ffd4c312a032c59803a01d2e4e",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-item-gold",
+   "path": "ui/item-gold.webp",
+   "bytes": 7614,
+   "sha256": "7f9ed254867c22bbdc0d3f1068062fcfe82a6c3dffeb820381331dc34359dfd0",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-item-harpoon",
+   "path": "ui/item-harpoon.webp",
+   "bytes": 8556,
+   "sha256": "4b386a6bdbc403ad2757ddb4c24bcd40ea25542368fe915364907bc5b12e9baf",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-item-homi",
+   "path": "ui/item-homi.webp",
+   "bytes": 8808,
+   "sha256": "9b05133bc8ee5f7bb2c8a003586b5fb87096973412b5fbfa2b9a051d27b5d024",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-knife",
+   "path": "ui/item-knife.webp",
+   "bytes": 6796,
+   "sha256": "2738954e495a4d3907cf6ef867f3fce1f2d2e66fb780bb65452a1fcd014fc63a",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-net",
+   "path": "ui/item-net.webp",
+   "bytes": 8834,
+   "sha256": "a1cffc8bc6686e68867239a3b5235e15b1c86801546efcdbb6b9cf219b3913f1",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-item-rifle",
+   "path": "ui/item-rifle.webp",
+   "bytes": 9172,
+   "sha256": "4bc99170a09cb334b33c710cdde98e88b2ef42cde9b14f00d3b0a5f388ec2780",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-item-sabre",
+   "path": "ui/item-sabre.webp",
+   "bytes": 6246,
+   "sha256": "76e34298e5e2d537301200b5360eb1714cb0b7948afef637ecd7b9b802e9e52b",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-shotgun",
+   "path": "ui/item-shotgun.webp",
+   "bytes": 9418,
+   "sha256": "5d11955c89f5ea38c925eade74d2443e88422a20d3a61b90d1f0fb4abeb0be19",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-item-sickle",
+   "path": "ui/item-sickle.webp",
+   "bytes": 6576,
+   "sha256": "0dcd72fde86e00c1eccedb8a5b5529817a42da8260b840d3e45597a9415cd657",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-item-sniper",
+   "path": "ui/item-sniper.webp",
+   "bytes": 8572,
+   "sha256": "261ef86ae545bf426965f3b689b9203bfd15bbd647909f2d39203de8992e812d",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 400,
+   "height": 180
+  },
+  {
+   "id": "ui-tip-poison",
+   "path": "ui/tip-poison.webp",
+   "bytes": 5292,
+   "sha256": "6321959b5b5d89907fbbce1130955cdc72fddaf56e22ee2b122928af8f3b3dfc",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-tip-power",
+   "path": "ui/tip-power.webp",
+   "bytes": 5422,
+   "sha256": "e250abeba4b3f6d9ed949eac3b68b9e38f9d06eee10dd36d9ef399354623c688",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-tip-shock",
+   "path": "ui/tip-shock.webp",
+   "bytes": 5314,
+   "sha256": "5808e8ffcd9ac291ca2f6823e1c76277b57f63539f5bdac1b7da59102c8157c9",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-tip-sleep",
+   "path": "ui/tip-sleep.webp",
+   "bytes": 5306,
+   "sha256": "a73bd6a55f9117db0d5e81b73356448435164a6286e75a102cf78e42f8a31517",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
   },
   {
    "id": "world-height",

@@ -9,5 +9,12 @@
     { "id": "vent-e", "mesh": "vent_1", "look": "vent", "x": 62, "z": -112, "sinkM": 0.3, "yaw": 300, "pitch": 0, "roll": 2, "scale": 1.3, "smokeM": 5.0 }
   ],
   "worms": { "around": ["vent-a", "vent-b", "vent-c", "vent-d", "vent-e"], "each": 13, "fromM": 1.6, "toM": 4.6 },
-  "boat": { "x": 0, "z": 40, "yaw": 25 }
+  "boat": { "x": 0, "z": 40, "yaw": 25 },
+  "sights": [
+    { "id": "kelp", "name": "다시마 숲", "x": -30, "z": 62, "upM": 3, "nearM": 13 },
+    { "id": "drop", "name": "절벽 끝", "x": 6, "z": 6, "upM": 3, "nearM": 12 },
+    { "id": "wreck", "name": "녹슨 난파선", "x": -24, "z": -36, "upM": 3, "nearM": 17 },
+    { "id": "whale", "name": "고래 무덤", "x": 26, "z": -104, "upM": 2, "nearM": 15 },
+    { "id": "vent", "name": "검은 굴뚝", "x": -48, "z": -108, "upM": 3, "nearM": 15 }
+  ]
 }

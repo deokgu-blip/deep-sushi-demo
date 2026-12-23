@@ -1,10 +1,10 @@
 {
   "gear": [
-    { "id": "tank", "name": "산소통", "unit": "초", "levels": [ { "value": 95, "cost": 0 }, { "value": 130, "cost": 260 }, { "value": 175, "cost": 700 }, { "value": 230, "cost": 1600 }, { "value": 300, "cost": 3600 } ] },
-    { "id": "suit", "name": "잠수복", "unit": "m", "levels": [ { "value": 60, "cost": 0 }, { "value": 160, "cost": 380 }, { "value": 330, "cost": 1100 }, { "value": 700, "cost": 2600 } ] },
-    { "id": "harpoon", "name": "작살총", "unit": "피해", "levels": [ { "value": 1, "cost": 0 }, { "value": 2, "cost": 320 }, { "value": 3, "cost": 900 }, { "value": 5, "cost": 2200 } ] },
-    { "id": "bag", "name": "채집망", "unit": "kg", "levels": [ { "value": 14, "cost": 0 }, { "value": 28, "cost": 220 }, { "value": 60, "cost": 640 }, { "value": 220, "cost": 1800 } ] },
-    { "id": "fins", "name": "오리발", "unit": "m/s", "levels": [ { "value": 3.0, "cost": 0 }, { "value": 3.6, "cost": 240 }, { "value": 4.3, "cost": 820 } ] },
-    { "id": "lamp", "name": "수중등", "unit": "밝기", "levels": [ { "value": 1, "cost": 0 }, { "value": 1.5, "cost": 300 }, { "value": 2.2, "cost": 980 } ] }
+    {"id": "tank", "name": "산소통", "unit": "초", "levels": [{"value": 95, "cost": 0}, {"value": 130, "cost": 260}, {"value": 175, "cost": 700}, {"value": 230, "cost": 1600}, {"value": 300, "cost": 3600}]},
+    {"id": "suit", "name": "잠수복", "unit": "m", "levels": [{"value": 60, "cost": 0}, {"value": 160, "cost": 380}, {"value": 330, "cost": 1100}, {"value": 700, "cost": 2600}]},
+    {"id": "harpoon", "name": "작살총", "unit": "피해", "levels": [{"value": 10, "cost": 0}, {"value": 17, "cost": 320}, {"value": 24, "cost": 900}, {"value": 32, "cost": 2200}, {"value": 40, "cost": 4800}]},
+    {"id": "bag", "name": "채집망", "unit": "kg", "levels": [{"value": 14, "cost": 0}, {"value": 28, "cost": 220}, {"value": 60, "cost": 640}, {"value": 220, "cost": 1800}]},
+    {"id": "fins", "name": "오리발", "unit": "m/s", "levels": [{"value": 3.0, "cost": 0}, {"value": 3.6, "cost": 240}, {"value": 4.3, "cost": 820}]},
+    {"id": "lamp", "name": "수중등", "unit": "밝기", "levels": [{"value": 1, "cost": 0}, {"value": 1.5, "cost": 300}, {"value": 2.2, "cost": 980}]}
   ]
 }
