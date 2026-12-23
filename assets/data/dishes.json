@@ -9,6 +9,7 @@
     {"id": "urchin", "name": "성게알 군함", "from": "urchin", "piecesPerKg": 7, "price": 40, "cuts": 0},
     {"id": "squid", "name": "오징어 초밥", "from": "squid", "piecesPerKg": 7, "price": 20, "cuts": 3},
     {"id": "crab", "name": "대게 초밥", "from": "crab", "piecesPerKg": 5, "price": 58, "cuts": 2},
-    {"id": "angler", "name": "아귀 간 군함", "from": "angler", "piecesPerKg": 1.2, "price": 96, "cuts": 0}
+    {"id": "angler", "name": "아귀 간 군함", "from": "angler", "piecesPerKg": 1.2, "price": 96, "cuts": 0},
+    {"id": "kraken", "name": "크라켄 초밥", "from": "kraken", "piecesPerKg": 1, "price": 150, "cuts": 4}
   ]
 }

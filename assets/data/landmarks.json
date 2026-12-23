@@ -29,17 +29,18 @@
     {"id": "galleon", "name": "가라앉은 해적선", "x": -4, "z": -104, "upM": 5, "nearM": 24}
   ],
   "lamps": [
-    {"on": "galleon", "at": [-2.2, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
-    {"on": "galleon", "at": [0, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
-    {"on": "galleon", "at": [2.2, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
-    {"on": "galleon", "at": [0.4, 1.6, 8.4], "rgb": [0.8, 4.2, 2.4], "model": true},
-    {"on": "galleon", "at": [0, -11.5, 5.0], "rgb": [0.9, 4.0, 2.2], "model": false}
+    {"on": "galleon", "at": [-2.2, -14.55, 11.6], "rgb": [1.4, 8, 4.6], "haze": 0.5, "model": true},
+    {"on": "galleon", "at": [2.2, -14.55, 11.6], "rgb": [1.4, 8, 4.6], "haze": 0.5, "model": true},
+    {"on": "galleon", "at": [0.4, 1.9, 8.4], "rgb": [14, 66, 40], "haze": 0.07, "model": true},
+    {"on": "galleon", "at": [-4.8, -9.5, 5.6], "rgb": [12, 56, 34], "haze": 0.06, "model": true},
+    {"on": "galleon", "at": [-3.4, 9.5, 8.2], "rgb": [12, 56, 34], "haze": 0.06, "model": true},
+    {"on": "galleon", "at": [-2.0, -1.5, 2.2], "rgb": [16, 76, 46], "haze": 0.06, "model": false}
   ],
   "hoards": [
     {"on": "galleon", "at": [1.9, -2.2, 5.44], "yaw": 200, "gold": 260},
     {"on": "galleon", "at": [-1.4, -7.6, 8.02], "yaw": 30, "gold": 180}
   ],
-  "route": {"path": [[0, 34], [7, 20], [4, 6], [-2, -8], [-14, -20], [-15, -34], [-10, -50], [-6, -66], [-4, -78], [-4, -88]], "everyM": 7.5, "upM": 3.2, "rgb": [5.2, 2.5, 0.7]},
+  "route": {"path": [[0, 34], [7, 20], [4, 6], [-2, -8], [-14, -20], [-15, -34], [-10, -50], [-6, -66], [-4, -78], [-4, -88]], "everyM": 7.5, "upM": 3.2, "rgb": [8, 3.9, 1.1], "haze": 0.6},
   "kraken": {"x": -3, "z": -100.5, "ship": 180, "supplies": [{"kind": "spring", "x": -17, "z": -93}, {"kind": "spring", "x": 11, "z": -94}, {"kind": "ammo", "x": -21, "z": -101}, {"kind": "ammo", "x": 15, "z": -101}, {"kind": "weapon", "x": 5, "z": -90}, {"kind": "supply", "x": -11, "z": -90}]},
   "worms": {"around": ["vent-a", "vent-b", "vent-c", "vent-d", "vent-e"], "each": 13, "fromM": 1.6, "toM": 4.6},
   "boat": {"x": 0, "z": 40, "yaw": 25}
