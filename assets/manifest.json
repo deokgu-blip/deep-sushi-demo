@@ -499,8 +499,8 @@
   {
    "id": "models-gear",
    "path": "models/gear.glb",
-   "bytes": 583012,
-   "sha256": "b755e5b834aa01f81521399ba009d0f588aeb562fac898629b8b83ff9d99318c",
+   "bytes": 760256,
+   "sha256": "d72652d08865ff2101ac4fa399f65aea61c0fa6bcc30314417f1e870b280fef1",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
