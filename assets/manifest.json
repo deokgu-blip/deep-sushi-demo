@@ -363,8 +363,8 @@
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 4784,
-   "sha256": "095f93502bda39de277c6ba488bf9c27e7744d5a3f570667a1014a18632b9f53",
+   "bytes": 5438,
+   "sha256": "92312b9d9c717d3518ab6328dc43241c2be9fcbff3ed41282a14c49604bd4bac",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -379,32 +379,32 @@
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 49672,
-   "sha256": "64f85c053fa17b8171173b1a8f2ceeacc7f9bfd2460d6f6d97f1033378ff230f",
+   "bytes": 49580,
+   "sha256": "c43d9f13451c43c5c13d1315f0181d614cbf75736add7a9a11b6d52aeeb17def",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 55120,
-   "sha256": "8edbecb4a5e36e5132f08415563382cca6b26542cbdb5b1fe4fa6763f99e7869",
+   "bytes": 55164,
+   "sha256": "e562d7500999426cd17e2231c71abe3ee8cc798a72a7431003e009a17395bb45",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 55064,
-   "sha256": "36118f9209306fdffd78a3a071560ea7972ae46bddc94d93ed728ae18e583b47",
+   "bytes": 55224,
+   "sha256": "0e0783ad6976947c0a2206a14995c9adbd9b48e7e5e3881a069674359a470ae6",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 55340,
-   "sha256": "6bb16592a73a9f4b509d18cb55a91bd7b24c06858ce5f05bb67da5e69f8516b4",
+   "bytes": 55504,
+   "sha256": "b0a283a5ee480c438a406a50b1ef06bd7a105fd999b260f91d7a8cf8ed4e8d95",
    "source": "fonts",
    "generatedBy": "fonts"
   },
@@ -1328,6 +1328,26 @@
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 320,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-glowjelly",
+   "path": "ui/fish-glowjelly.webp",
+   "bytes": 20762,
+   "sha256": "8183bc9942226fd308c401acd31a823d57b1998de1adb84b6a5fef874d476a52",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
+   "height": 200
+  },
+  {
+   "id": "ui-fish-jelly",
+   "path": "ui/fish-jelly.webp",
+   "bytes": 20816,
+   "sha256": "a951f9f0a0768d14e041a5899ea6570709895340ee2c9658f6b87c4644622410",
+   "source": "pipeline/blender/icons.py",
+   "generatedBy": "ui",
+   "width": 200,
    "height": 200
   },
   {
