@@ -523,8 +523,8 @@
   {
    "id": "models-flora",
    "path": "models/flora.glb",
-   "bytes": 2186956,
-   "sha256": "480ae8ab8e555cce2b6a1fc2d5cd31126b14b783366c96cb689783a4c6d1d3b8",
+   "bytes": 1969236,
+   "sha256": "d5f3d634a7db8fe0f3e7d0d85c0d486fb70fb09b9fa1c645aa8c5f8e4c119630",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -651,8 +651,8 @@
   {
    "id": "models-shore",
    "path": "models/shore.glb",
-   "bytes": 220116,
-   "sha256": "8bbd67a751b539cbb0a94e2fc523deb3a05d8e9a548e80746e24c516dda9552f",
+   "bytes": 220996,
+   "sha256": "2f48c804e5313a2fc7690582249967610269fb7b46b93d017a445d1dbc7af246",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
