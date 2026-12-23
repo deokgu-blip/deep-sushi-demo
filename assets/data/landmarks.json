@@ -1,20 +1,46 @@
 {
   "landmarks": [
-    { "id": "wreck", "mesh": "wreck", "look": "rust", "x": -24, "z": -36, "sinkM": 1.5, "yaw": 58, "pitch": -4, "roll": 24, "scale": 1 },
-    { "id": "whale", "mesh": "whale", "look": "bone", "x": 26, "z": -104, "sinkM": 0.25, "yaw": -35, "pitch": 0, "roll": 5, "scale": 1 },
-    { "id": "vent-a", "mesh": "vent_2", "look": "vent", "x": -48, "z": -106, "sinkM": 0.4, "yaw": 0, "pitch": 0, "roll": 0, "scale": 1.5, "smokeM": 5.4 },
-    { "id": "vent-b", "mesh": "vent_0", "look": "vent", "x": -44, "z": -110, "sinkM": 0.3, "yaw": 120, "pitch": 0, "roll": 3, "scale": 1.2, "smokeM": 4.6 },
-    { "id": "vent-c", "mesh": "vent_1", "look": "vent", "x": -52.5, "z": -111, "sinkM": 0.3, "yaw": 210, "pitch": 0, "roll": -4, "scale": 1.7, "smokeM": 6.2 },
-    { "id": "vent-d", "mesh": "vent_0", "look": "vent", "x": -47, "z": -116, "sinkM": 0.3, "yaw": 40, "pitch": 2, "roll": 0, "scale": 0.9, "smokeM": 3.4 },
-    { "id": "vent-e", "mesh": "vent_1", "look": "vent", "x": 62, "z": -112, "sinkM": 0.3, "yaw": 300, "pitch": 0, "roll": 2, "scale": 1.3, "smokeM": 5.0 }
+    {"id": "wreck", "mesh": "wreck", "look": "rust", "x": -24, "z": -36, "sinkM": 1.5, "yaw": 58, "pitch": -4, "roll": 24, "scale": 1},
+    {"id": "whale", "mesh": "whale", "look": "bone", "x": 26, "z": -104, "sinkM": 0.25, "yaw": -35, "pitch": 0, "roll": 5, "scale": 1},
+    {"id": "vent-a", "mesh": "vent_2", "look": "vent", "x": -48, "z": -106, "sinkM": 0.4, "yaw": 0, "pitch": 0, "roll": 0, "scale": 1.5, "smokeM": 5.4},
+    {"id": "vent-b", "mesh": "vent_0", "look": "vent", "x": -44, "z": -110, "sinkM": 0.3, "yaw": 120, "pitch": 0, "roll": 3, "scale": 1.2, "smokeM": 4.6},
+    {"id": "vent-c", "mesh": "vent_1", "look": "vent", "x": -52.5, "z": -111, "sinkM": 0.3, "yaw": 210, "pitch": 0, "roll": -4, "scale": 1.7, "smokeM": 6.2},
+    {"id": "vent-d", "mesh": "vent_0", "look": "vent", "x": -47, "z": -116, "sinkM": 0.3, "yaw": 40, "pitch": 2, "roll": 0, "scale": 0.9, "smokeM": 3.4},
+    {"id": "vent-e", "mesh": "vent_1", "look": "vent", "x": 62, "z": -112, "sinkM": 0.3, "yaw": 300, "pitch": 0, "roll": 2, "scale": 1.3, "smokeM": 5.0},
+    {"id": "galleon", "mesh": "galleon_wood", "look": "timber", "x": -4, "z": -112, "sinkM": 1.3, "yaw": 90, "pitch": 0, "roll": -9},
+    {"id": "galleon-iron", "mesh": "galleon_iron", "look": "iron", "x": -4, "z": -112, "sinkM": 1.3, "yaw": 90, "pitch": 0, "roll": -9},
+    {"id": "galleon-sail", "mesh": "galleon_sail", "look": "canvas", "x": -4, "z": -112, "sinkM": 1.3, "yaw": 90, "pitch": 0, "roll": -9},
+    {"id": "galleon-rope", "mesh": "galleon_rope", "look": "rope", "x": -4, "z": -112, "sinkM": 1.3, "yaw": 90, "pitch": 0, "roll": -9},
+    {"id": "crew-0-bone", "mesh": "crewstand_bone", "look": "bone", "on": "galleon", "at": [0, -6.75, 8.06], "yaw": 0},
+    {"id": "crew-0-cloth", "mesh": "crewstand_cloth", "look": "cloth", "on": "galleon", "at": [0, -6.75, 8.06], "yaw": 0},
+    {"id": "crew-1-bone", "mesh": "crewsit_bone", "look": "bone", "on": "galleon", "at": [2.75, -1.2, 5.4], "yaw": 62},
+    {"id": "crew-1-cloth", "mesh": "crewsit_cloth", "look": "cloth", "on": "galleon", "at": [2.75, -1.2, 5.4], "yaw": 62},
+    {"id": "crew-2-bone", "mesh": "crewlie_bone", "look": "bone", "on": "galleon", "at": [-1.7, -9.4, 8.0], "yaw": 140},
+    {"id": "crew-2-cloth", "mesh": "crewlie_cloth", "look": "cloth", "on": "galleon", "at": [-1.7, -9.4, 8.0], "yaw": 140},
+    {"id": "crew-3-bone", "mesh": "crewsit_bone", "look": "bone", "on": "galleon", "at": [-2.5, 6.4, 5.42], "yaw": -120},
+    {"id": "crew-3-cloth", "mesh": "crewsit_cloth", "look": "cloth", "on": "galleon", "at": [-2.5, 6.4, 5.42], "yaw": -120}
   ],
-  "worms": { "around": ["vent-a", "vent-b", "vent-c", "vent-d", "vent-e"], "each": 13, "fromM": 1.6, "toM": 4.6 },
-  "boat": { "x": 0, "z": 40, "yaw": 25 },
   "sights": [
-    { "id": "kelp", "name": "다시마 숲", "x": -30, "z": 62, "upM": 3, "nearM": 13 },
-    { "id": "drop", "name": "절벽 끝", "x": 6, "z": 6, "upM": 3, "nearM": 12 },
-    { "id": "wreck", "name": "녹슨 난파선", "x": -24, "z": -36, "upM": 3, "nearM": 17 },
-    { "id": "whale", "name": "고래 무덤", "x": 26, "z": -104, "upM": 2, "nearM": 15 },
-    { "id": "vent", "name": "검은 굴뚝", "x": -48, "z": -108, "upM": 3, "nearM": 15 }
-  ]
+    {"id": "kelp", "name": "다시마 숲", "x": -30, "z": 62, "upM": 3, "nearM": 13},
+    {"id": "drop", "name": "절벽 끝", "x": 6, "z": 6, "upM": 3, "nearM": 12},
+    {"id": "wreck", "name": "녹슨 난파선", "x": -24, "z": -36, "upM": 3, "nearM": 17},
+    {"id": "whale", "name": "고래 무덤", "x": 26, "z": -104, "upM": 2, "nearM": 15},
+    {"id": "vent", "name": "검은 굴뚝", "x": -48, "z": -108, "upM": 3, "nearM": 15},
+    {"id": "galleon", "name": "가라앉은 해적선", "x": -4, "z": -104, "upM": 5, "nearM": 24}
+  ],
+  "lamps": [
+    {"on": "galleon", "at": [-2.2, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
+    {"on": "galleon", "at": [0, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
+    {"on": "galleon", "at": [2.2, -14.55, 11.6], "rgb": [0.7, 3.6, 2.0], "model": true},
+    {"on": "galleon", "at": [0.4, 1.6, 8.4], "rgb": [0.8, 4.2, 2.4], "model": true},
+    {"on": "galleon", "at": [0, -11.5, 5.0], "rgb": [0.9, 4.0, 2.2], "model": false}
+  ],
+  "hoards": [
+    {"on": "galleon", "at": [1.9, -2.2, 5.44], "yaw": 200, "gold": 260},
+    {"on": "galleon", "at": [-1.4, -7.6, 8.02], "yaw": 30, "gold": 180}
+  ],
+  "route": {"path": [[0, 34], [7, 20], [4, 6], [-2, -8], [-14, -20], [-15, -34], [-10, -50], [-6, -66], [-4, -78], [-4, -88]], "everyM": 7.5, "upM": 3.2, "rgb": [5.2, 2.5, 0.7]},
+  "kraken": {"x": -3, "z": -100.5, "ship": 180, "supplies": [{"kind": "spring", "x": -17, "z": -93}, {"kind": "spring", "x": 11, "z": -94}, {"kind": "ammo", "x": -21, "z": -101}, {"kind": "ammo", "x": 15, "z": -101}, {"kind": "weapon", "x": 5, "z": -90}, {"kind": "supply", "x": -11, "z": -90}]},
+  "worms": {"around": ["vent-a", "vent-b", "vent-c", "vent-d", "vent-e"], "each": 13, "fromM": 1.6, "toM": 4.6},
+  "boat": {"x": 0, "z": 40, "yaw": 25}
 }

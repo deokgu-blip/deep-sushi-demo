@@ -113,6 +113,14 @@
    "generatedBy": "audio"
   },
   {
+   "id": "audio-draw",
+   "path": "audio/draw.m4a",
+   "bytes": 2951,
+   "sha256": "22dce24d313d20dd35b7f9c06686338687fc85c06063ffa1b567d69a51b2e12c",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
    "id": "audio-empty",
    "path": "audio/empty.m4a",
    "bytes": 2040,
@@ -323,24 +331,24 @@
   {
    "id": "data-arms-chef",
    "path": "data/arms-chef.json",
-   "bytes": 2249,
-   "sha256": "d40e18f943c7da506e6ffa24140543a55846c4ec47cbdc348fe72dee4669010f",
+   "bytes": 2250,
+   "sha256": "45d96870941ccb0bcf795ef1d9196e4e86a1316f5aafea7813b6d4f89eb4fb9e",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-arms",
    "path": "data/arms.json",
-   "bytes": 2243,
-   "sha256": "8f86663a721adf700a6bce42d8fe675185d7816dfc1bf6cff8a6f9f6debd9048",
+   "bytes": 2241,
+   "sha256": "46e45b20f223ea0449798d27dda95a25828bc33b952d76a62c6defec6401165f",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-colliders",
    "path": "data/colliders.json",
-   "bytes": 66444,
-   "sha256": "2bef58c1ec4ad82fda2a46334ea921d40a8ebf9b08ff182d78f87594d28b1f82",
+   "bytes": 126281,
+   "sha256": "939321a34c9b9022bb801d856503738a75c7891f4dee8f754c6860084f221656",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -363,24 +371,24 @@
   {
    "id": "data-holds",
    "path": "data/holds.json",
-   "bytes": 1269,
-   "sha256": "e5abc807ddd279271d43e2ddb81ed70f0a40213ff2fe51931e0845477f302a20",
+   "bytes": 494,
+   "sha256": "4af2de81dd423bb0c94db2a89b1dac586449f6f5cc696117f6e9478d9440cae3",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-landmarks",
    "path": "data/landmarks.json",
-   "bytes": 1707,
-   "sha256": "2c4a64c870ce75482c4b34afcf3fe2edb9aa6640b9828e4d79363cbcba75292a",
+   "bytes": 4398,
+   "sha256": "366327013506bd43e3254e8d9f33c84572df08abe413318d35e2e033fb442d7e",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 5980,
-   "sha256": "ba3d545de81520bf5a84b05a3392f3fea2d398fafc361783df3698c469703952",
+   "bytes": 6885,
+   "sha256": "a3951ed48b244d7eb39987c4192bf6860dbbe535173789b83ee1a6cebedeb3d4",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -395,48 +403,48 @@
   {
    "id": "fonts-dohyeon",
    "path": "fonts/dohyeon.woff2",
-   "bytes": 50596,
-   "sha256": "05832b6c10e471ab3bd54523a5b18a3cefde2548b24dae179538fd1afd399175",
+   "bytes": 51832,
+   "sha256": "965e3a231e5a641044acd68df319690f7e5f4c8fdcb3e176f6d29e5af0d772d8",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 56292,
-   "sha256": "59879e51015e8b2e25cca1cebd0ff3b8927c35ba67dcb2dd526daa4fd8211d1a",
+   "bytes": 57696,
+   "sha256": "925b2185155a212a5ae1ee6228f3f3ad8b2fd5da74fbf90e5dedefc1c7dbadc4",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 56328,
-   "sha256": "54117757f623cdac42a97f75cdafa7d07ed6492510e4804f145196a26e172b3d",
+   "bytes": 57420,
+   "sha256": "50c00d61062ef40c93ecf647531c0952763e174437a33b24eaacaa035da592d6",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 56396,
-   "sha256": "93f209c8001304d43af598d4ada792988313651d871dc38ba24d2ed6f05347c1",
+   "bytes": 57936,
+   "sha256": "13d4f9f975fe4fe14090e948cc866ccbb93c2e25b26cbe9a44c059f713f44665",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "models-arms-chef",
    "path": "models/arms-chef.bin",
-   "bytes": 303402,
-   "sha256": "38d017bc04a260e6ada85ff133a291f0dcc8ddb72ba0211df586b15b1460f47f",
+   "bytes": 303778,
+   "sha256": "d510cc36e9adb71d0d2c2b6f6048486b5396b0a9658e4adfb5d879b90cdad8da",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-arms",
    "path": "models/arms.bin",
-   "bytes": 260236,
-   "sha256": "7688b41a3232c834cf126967bebb2ff17961994c21b7805e324c8c2b5bc05656",
+   "bytes": 260605,
+   "sha256": "e28fd064c6432a8500cafb9e39310d1301290cf2fdf49a648351b28c77b686a4",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -459,8 +467,8 @@
   {
    "id": "models-gear",
    "path": "models/gear.glb",
-   "bytes": 1386632,
-   "sha256": "5ea044fe8dc7bff6415ae592c397aa405f59d1b3c4fed67515d79523a4cefad7",
+   "bytes": 583012,
+   "sha256": "b755e5b834aa01f81521399ba009d0f588aeb562fac898629b8b83ff9d99318c",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -521,10 +529,26 @@
    "generatedBy": "models"
   },
   {
+   "id": "models-kraken",
+   "path": "models/kraken.glb",
+   "bytes": 682996,
+   "sha256": "4ca426a0ab6367546c1801157a9151b73ba46922b5fff38e773cdd2c8e8106b2",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
    "id": "models-loot",
    "path": "models/loot.glb",
    "bytes": 1607260,
    "sha256": "defaba7ba87d277ba54821ceabd41ab05c1c55069aa9511138b734e7220533af",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-pirates",
+   "path": "models/pirates.glb",
+   "bytes": 1613096,
+   "sha256": "b65d73205a7e46535bacb6bd0d02b381561ee51cf2157c11970de89b152af7e1",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -1555,8 +1579,8 @@
   {
    "id": "ui-item-dart",
    "path": "ui/item-dart.webp",
-   "bytes": 9122,
-   "sha256": "a19d5d6ac60dc8b44f927e4a013f9e9621f3f0ffd4c312a032c59803a01d2e4e",
+   "bytes": 9296,
+   "sha256": "36f047cbf763897ebcc0df35b534e4afb35214097b61f4a555d6ec32f09b4126",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
@@ -1575,8 +1599,8 @@
   {
    "id": "ui-item-harpoon",
    "path": "ui/item-harpoon.webp",
-   "bytes": 8556,
-   "sha256": "4b386a6bdbc403ad2757ddb4c24bcd40ea25542368fe915364907bc5b12e9baf",
+   "bytes": 9628,
+   "sha256": "4c8ad350744e50a35a8a9d52b94bb9a59b17bb839c77d1b23166e4553d044e24",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
@@ -1605,8 +1629,8 @@
   {
    "id": "ui-item-net",
    "path": "ui/item-net.webp",
-   "bytes": 8834,
-   "sha256": "a1cffc8bc6686e68867239a3b5235e15b1c86801546efcdbb6b9cf219b3913f1",
+   "bytes": 7970,
+   "sha256": "07bf8be2786599f5e42ae49be0ba24f006371f153ab65c20716a6fee14b22101",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
@@ -1625,8 +1649,8 @@
   {
    "id": "ui-item-rifle",
    "path": "ui/item-rifle.webp",
-   "bytes": 9172,
-   "sha256": "4bc99170a09cb334b33c710cdde98e88b2ef42cde9b14f00d3b0a5f388ec2780",
+   "bytes": 9340,
+   "sha256": "a39423a9f348bc006166ac1a06dee675feee199287982eeb8c43bab5a89096ff",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
@@ -1645,8 +1669,8 @@
   {
    "id": "ui-item-shotgun",
    "path": "ui/item-shotgun.webp",
-   "bytes": 9418,
-   "sha256": "5d11955c89f5ea38c925eade74d2443e88422a20d3a61b90d1f0fb4abeb0be19",
+   "bytes": 9136,
+   "sha256": "eac741c639f39870a1d7fc842d21d4d94f686779017a262412ab470af167600b",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
@@ -1665,8 +1689,8 @@
   {
    "id": "ui-item-sniper",
    "path": "ui/item-sniper.webp",
-   "bytes": 8572,
-   "sha256": "261ef86ae545bf426965f3b689b9203bfd15bbd647909f2d39203de8992e812d",
+   "bytes": 9622,
+   "sha256": "a4b31dd6131b2fe917392c69a3117f5e78f0831442de7d4bf4aecb36fd8fe23e",
    "source": "pipeline/blender/icons.py",
    "generatedBy": "ui",
    "width": 400,
