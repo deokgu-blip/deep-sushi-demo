@@ -531,8 +531,8 @@
   {
    "id": "models-gear",
    "path": "models/gear.glb",
-   "bytes": 760256,
-   "sha256": "d72652d08865ff2101ac4fa399f65aea61c0fa6bcc30314417f1e870b280fef1",
+   "bytes": 760260,
+   "sha256": "471ce0ccee1d7f146f3cdd5933a037e00bead8e5077c506555099198e27fff8c",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -611,8 +611,8 @@
   {
    "id": "models-kitchen",
    "path": "models/kitchen.glb",
-   "bytes": 1259740,
-   "sha256": "d10d98ed0a606d292135eed5856e3742de24dbf8b8cb0c6f8ded98f47e15ca3f",
+   "bytes": 1260172,
+   "sha256": "e0780a0f9d44ab51030415d659ac219b374a44db38989ab4b22ce71923b785e1",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -627,16 +627,16 @@
   {
    "id": "models-loot",
    "path": "models/loot.glb",
-   "bytes": 1607260,
-   "sha256": "defaba7ba87d277ba54821ceabd41ab05c1c55069aa9511138b734e7220533af",
+   "bytes": 1644312,
+   "sha256": "276e16245591cea71be5650f83c1ee1c5ea96dce74af41ee0b31b053e1f67e6d",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
   {
    "id": "models-pirates",
    "path": "models/pirates.glb",
-   "bytes": 1476688,
-   "sha256": "a5d23315b8e685577002a17ae38f85560b369cb66743806b2b24210aea4e73bb",
+   "bytes": 1476696,
+   "sha256": "c0ecf832ebce70947b8cf3f82fa63f35e7752ce775442b956494a8fbf194accb",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -1363,6 +1363,306 @@
    "generatedBy": "textures",
    "width": 4096,
    "height": 4096
+  },
+  {
+   "id": "textures-land-bark-a",
+   "path": "textures/land-bark-a.webp",
+   "bytes": 45758,
+   "sha256": "53b81bc408af7b7f56390f1df5cb864ea80d2bdf3274bbc850783a16a75d181d",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-bark-b",
+   "path": "textures/land-bark-b.webp",
+   "bytes": 188438,
+   "sha256": "9d570616251ca9ca39a1e0b8cdb1f237ba7b6189fcdc64a519d738b4bac8c51e",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-beach-a",
+   "path": "textures/land-beach-a.webp",
+   "bytes": 175876,
+   "sha256": "42b3c56d0c702fa4a5e7543251bc9c7d70857a6e2a4df05e608b49262563f799",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-beach-b",
+   "path": "textures/land-beach-b.webp",
+   "bytes": 112420,
+   "sha256": "20e64bdabd6219ac98fbfb7c9e403358645b8ed2d036604a0ca332af1997a0fb",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-clay-a",
+   "path": "textures/land-clay-a.webp",
+   "bytes": 159272,
+   "sha256": "0391007a34fe79d9d04f52b3b994ea776f1cc440d384fd886f082ba04fe337bc",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-clay-b",
+   "path": "textures/land-clay-b.webp",
+   "bytes": 254416,
+   "sha256": "33f1863ad406f8c348e09a41ddb8b95c1693e14c899a49d7145cc1644c00d3be",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-concrete-a",
+   "path": "textures/land-concrete-a.webp",
+   "bytes": 60092,
+   "sha256": "6f2ff80b1f56fc3730aa866c4d2256d03353debb0222cc11ae8e0f851dc9b418",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-concrete-b",
+   "path": "textures/land-concrete-b.webp",
+   "bytes": 61938,
+   "sha256": "0d02163f320e831058830a06ac67d067e0c1b071fc05071ad62a64944b228e0c",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-fabric-a",
+   "path": "textures/land-fabric-a.webp",
+   "bytes": 36600,
+   "sha256": "4b2d7c78c6cdd53ea6203ca524a82fb85cce20ebcbba4977fcc6da4b98e88806",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-fabric-b",
+   "path": "textures/land-fabric-b.webp",
+   "bytes": 231444,
+   "sha256": "60976b494699bffebcf04b0475d5c98e5d2b0cf35b8e133281e6f68f46c1f183",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-grass-a",
+   "path": "textures/land-grass-a.webp",
+   "bytes": 364794,
+   "sha256": "6d4247c7aeda22e3c4b18cddb748644c952afe5f173071bbb6d1002a5ee0d593",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-grass-b",
+   "path": "textures/land-grass-b.webp",
+   "bytes": 540422,
+   "sha256": "7748d7ffd6f298c985233b6ab850f8b5dc4156a6e6e46eee4c923e7ca2b6913a",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-kawara-a",
+   "path": "textures/land-kawara-a.webp",
+   "bytes": 171308,
+   "sha256": "acd32b2ecba01d030fdb47301649c4b54c3f17cf01336de0a48921aee0ebfa7b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-kawara-b",
+   "path": "textures/land-kawara-b.webp",
+   "bytes": 208686,
+   "sha256": "310ca434031f369af8263271a6afaa0b54028159c2d568d9ca2a2957090cc8ff",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-leaf-a",
+   "path": "textures/land-leaf-a.webp",
+   "bytes": 123592,
+   "sha256": "e68a914fbb3d80b9844b9eb77ce5f56432adb802aa47443f72cb7158059fc3a8",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-metal-a",
+   "path": "textures/land-metal-a.webp",
+   "bytes": 122272,
+   "sha256": "7c34ec99499b35c5d95cf009c7414f59e4a85e84ee370b78605b233c741a4235",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-metal-b",
+   "path": "textures/land-metal-b.webp",
+   "bytes": 89162,
+   "sha256": "216e5470d57a70dde87303c6d4b3c35bbf2cce8b1dc5581697b4b43ca80fe775",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-net-a",
+   "path": "textures/land-net-a.webp",
+   "bytes": 244248,
+   "sha256": "3895c23c3fd91e6411d4c1354385a782d87e2fa68ec73809980b779960d42101",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-net-b",
+   "path": "textures/land-net-b.webp",
+   "bytes": 493312,
+   "sha256": "58452275eedf827c6e67e90976c5caa743a5fa9ddfb0938c34ad0d9cb0c88970",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-paint-a",
+   "path": "textures/land-paint-a.webp",
+   "bytes": 54962,
+   "sha256": "0665e4764aa20e5d68a35c7024b7feff422b57887af89871269699cce800e2f1",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-paint-b",
+   "path": "textures/land-paint-b.webp",
+   "bytes": 64774,
+   "sha256": "53d0623a6082a6d52377af2f96ddb099048486362185d2e969b2822ab85c1f65",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-paver-a",
+   "path": "textures/land-paver-a.webp",
+   "bytes": 59814,
+   "sha256": "bb084b9f7aff47e2dda508af4085dc4e3c8c6141cc580c1cc4f7a908644e56ef",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-paver-b",
+   "path": "textures/land-paver-b.webp",
+   "bytes": 141030,
+   "sha256": "4c03a294e0176b0ddc9d6cb35a94c36c7db86aece3ba4cac521d1d8850a9ed14",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-plaster-a",
+   "path": "textures/land-plaster-a.webp",
+   "bytes": 9824,
+   "sha256": "52534bf9a19193cbf4f008dc1889fab77f9ff954e2fe757d3c4756755641815c",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-plaster-b",
+   "path": "textures/land-plaster-b.webp",
+   "bytes": 32212,
+   "sha256": "d3c4b0e780c42500671e0c28a43f367bb086dc96d9eb934b1081082ff716fdac",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-sign-a",
+   "path": "textures/land-sign-a.webp",
+   "bytes": 216058,
+   "sha256": "aa7245f4500e7030ed53f5021d07830152c1af224517093453e8d9a2bf53eeb4",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 2048,
+   "height": 2048
+  },
+  {
+   "id": "textures-land-stone-a",
+   "path": "textures/land-stone-a.webp",
+   "bytes": 28268,
+   "sha256": "777b84997f906896379a11ed57c31973e608ceef0a8ce7bd6c8cd9293d020d5e",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-stone-b",
+   "path": "textures/land-stone-b.webp",
+   "bytes": 187696,
+   "sha256": "468155f417520f6ff2ffa5d6c0842f04f889e428a635cd466ef4d068c993834f",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-wood-a",
+   "path": "textures/land-wood-a.webp",
+   "bytes": 39500,
+   "sha256": "bea3df34e3459b61adf4dc607b35707c5c210aa08c3d4ff04c061f6e16807af5",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-land-wood-b",
+   "path": "textures/land-wood-b.webp",
+   "bytes": 136864,
+   "sha256": "08fe7ecde2af4bbb258c24385c1452b87b125542d537c47e13085018293387ce",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
   },
   {
    "id": "textures-reefrock-a",
