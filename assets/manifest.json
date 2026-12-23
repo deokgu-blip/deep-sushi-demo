@@ -195,8 +195,8 @@
   {
    "id": "data-dishes",
    "path": "data/dishes.json",
-   "bytes": 825,
-   "sha256": "0cc33c4c8f296b25197773ce965718001de20e15920982372b0ab09a350c608f",
+   "bytes": 1135,
+   "sha256": "5058144948e31388a6024e1f5e28ae48818b0faefe6e1cf2031b3b192e35c85d",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -204,7 +204,7 @@
    "id": "data-gear",
    "path": "data/gear.json",
    "bytes": 1148,
-   "sha256": "c2dc753a36237444429ced97ae5e2d29206ef1fede50f0fa5f4a63ec5194bebb",
+   "sha256": "285c85f9499add0ee21fd2a915439cada8df74f0211ad8e4f8d3f5089837de53",
    "source": "pipeline/",
    "generatedBy": "data"
   },
@@ -219,40 +219,40 @@
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 3038,
-   "sha256": "11a20b9fa0686fdd45c5081fe37d6e094ead762463ee28e496750558072d6fd5",
+   "bytes": 4414,
+   "sha256": "eb3bea97813b4449442a1cf429a540a7764596357c0abaa936eb84824cfa736c",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 48904,
-   "sha256": "b734f471e3dbc4f20d86bb9d4e0d41d60c8189a244896b70b167055163590660",
+   "bytes": 50600,
+   "sha256": "176562cd7ced068af58c65a5dee33440a9c198143c8d95bc6d9f9a8c92245240",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 48904,
-   "sha256": "aaf8814112757fbd2eb6523fb32e39cf584f4dda9f52b9a0b256077eba29d54d",
+   "bytes": 50612,
+   "sha256": "303441f83c07fb696a767ddbd8e12f07dd9c16c2d16a9b12e687de36d43a4725",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 49148,
-   "sha256": "52055ce80fa35e384d5a8cac275212b54f7b536f91ce64d395092efefaa7a2b5",
+   "bytes": 50744,
+   "sha256": "da5100e5d4c347ffdb9ff5b6359148bb8e5ec2d1f8a47f6086bec772a97e55da",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "models-fish",
    "path": "models/fish.glb",
-   "bytes": 597548,
-   "sha256": "47aabadff6c23a582944c75f9dc63881b4bc910823b0d63af26c2869f6120454",
+   "bytes": 855188,
+   "sha256": "08294bc978db0c2e2ae961fc286eb0fa36e239b935756b9fb2cb234b84965a0c",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -317,6 +317,14 @@
    "path": "models/guest5.glb",
    "bytes": 820920,
    "sha256": "9c2eb9833cc14f5ed4277c2212265ee3a47dd5e9e03d5d75c10fe7c059243629",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-hands",
+   "path": "models/hands.glb",
+   "bytes": 177076,
+   "sha256": "5b4b31a43f0f5ba8a209fc74b92bc901e6ea17db41587230b63f2f4e933ed0a0",
    "source": "pipeline/blender/",
    "generatedBy": "models"
   },
@@ -415,6 +423,26 @@
    "height": 1024
   },
   {
+   "id": "textures-fish-angler-a",
+   "path": "textures/fish-angler-a.webp",
+   "bytes": 19756,
+   "sha256": "bcd297b9d3315354c2707466f6680eeed301abc1da392f0b5ce9e6ef756cc7e9",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-angler-b",
+   "path": "textures/fish-angler-b.webp",
+   "bytes": 83092,
+   "sha256": "498cb6d49b46015efe45ca7c369fef074d956ef3f30686ffbab19716413a5343",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
    "id": "textures-fish-butterfly-a",
    "path": "textures/fish-butterfly-a.webp",
    "bytes": 84302,
@@ -455,6 +483,26 @@
    "height": 1024
   },
   {
+   "id": "textures-fish-crab-a",
+   "path": "textures/fish-crab-a.webp",
+   "bytes": 28602,
+   "sha256": "31994070255bbaa07165e20ee38a0f7691082bfd2491ca63b886ef4b196b1de4",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-crab-b",
+   "path": "textures/fish-crab-b.webp",
+   "bytes": 80842,
+   "sha256": "20806325a03effc550fa1132f18d022ec7e5db1ac0bbaafa036e61ba6aa2d6a7",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
    "id": "textures-fish-damsel-a",
    "path": "textures/fish-damsel-a.webp",
    "bytes": 74742,
@@ -489,6 +537,26 @@
    "path": "textures/fish-mackerel-b.webp",
    "bytes": 187298,
    "sha256": "5f73ffaa7e351461ab67670ac1f5c2dc58c32f1ba9dc9c0b46652d9469fa3892",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-manta-a",
+   "path": "textures/fish-manta-a.webp",
+   "bytes": 15468,
+   "sha256": "fd2dcafb2a2eed728bcc71e78492e3bdf5a3b7c0a329ece38012cf9c71877f23",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-manta-b",
+   "path": "textures/fish-manta-b.webp",
+   "bytes": 37420,
+   "sha256": "6c80d4ecc73ba39e0cf373c0da8ccfa9805aa8457d182af5d57ef3fe9eddc1c8",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 1024,
@@ -555,6 +623,26 @@
    "height": 1024
   },
   {
+   "id": "textures-fish-squid-a",
+   "path": "textures/fish-squid-a.webp",
+   "bytes": 72990,
+   "sha256": "9b0667eaa039c436de72b1793f6f39dc12a7bac9fbc0bfc2c3db9ff7a0bfa792",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-squid-b",
+   "path": "textures/fish-squid-b.webp",
+   "bytes": 26962,
+   "sha256": "24676a8afbe36507b8ec332092c83620099cc379df38969b21f6075f6121aa80",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
    "id": "textures-fish-tuna-a",
    "path": "textures/fish-tuna-a.webp",
    "bytes": 54012,
@@ -569,6 +657,26 @@
    "path": "textures/fish-tuna-b.webp",
    "bytes": 192960,
    "sha256": "c9d5ab976e905631d9097bccdeeef2b6b3fbc7ca137f04322bf451101d3b1599",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-turtle-a",
+   "path": "textures/fish-turtle-a.webp",
+   "bytes": 58798,
+   "sha256": "26b8d9a4f8ef1dfca318b154f57df3df1a5b70356f795330aabe25a845eb0fd5",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-turtle-b",
+   "path": "textures/fish-turtle-b.webp",
+   "bytes": 87696,
+   "sha256": "4210a5144b1e330a773d6b3da05335dc9086ca203cd4ce1a5e82ba684355a9e7",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 1024,
@@ -609,6 +717,46 @@
    "path": "textures/flesh-alfonsino-b.webp",
    "bytes": 14618,
    "sha256": "83ed86c9d3c725cad76ad7cc6665856a92d347873423081ca46b60731b006e2b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-angler-a",
+   "path": "textures/flesh-angler-a.webp",
+   "bytes": 12778,
+   "sha256": "3593f89927f80219601082a65cd7f72930347ecbf5e1fc5c4dcc09c80f0f8f0f",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-angler-b",
+   "path": "textures/flesh-angler-b.webp",
+   "bytes": 116212,
+   "sha256": "0c2478d8c3893d461521efb65604a68304d1c5214bb9a75dd223fd461103b49f",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-crab-a",
+   "path": "textures/flesh-crab-a.webp",
+   "bytes": 17756,
+   "sha256": "c445800a182aef1bb126188e719011fac4c0a59bd5214d34d8ad7acfd9c06f54",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-crab-b",
+   "path": "textures/flesh-crab-b.webp",
+   "bytes": 46538,
+   "sha256": "7e98de33c0e74c74f9241948ffc94a618bbfc6c96cf8ce51470267b368ddd7e4",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 768,
@@ -689,6 +837,26 @@
    "path": "textures/flesh-seabream-b.webp",
    "bytes": 14446,
    "sha256": "e4ef0bc6658a870df95d1c591c964b671acc1d60303e5b53d1d52693e4c35f6b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-squid-a",
+   "path": "textures/flesh-squid-a.webp",
+   "bytes": 4110,
+   "sha256": "9539d084d45f186c0c1854b94633f62814bd440e5797623ebabe9913d03e77fe",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-squid-b",
+   "path": "textures/flesh-squid-b.webp",
+   "bytes": 2624,
+   "sha256": "807306ff3911189c424aff80c44f91b9ab8fafa6f70db7717e149ce1af291cca",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 768,
@@ -847,8 +1015,8 @@
   {
    "id": "textures-reefrock-a",
    "path": "textures/reefrock-a.webp",
-   "bytes": 523812,
-   "sha256": "e725a410ae293114d309283cc9986e49369c5fd86c76c63be268d7f1148505ca",
+   "bytes": 527162,
+   "sha256": "01f28ffdd21d117bc7d78b4042e84f3ace5ba663774299078846993b8caaa9f3",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 1024,
@@ -857,8 +1025,8 @@
   {
    "id": "textures-reefrock-b",
    "path": "textures/reefrock-b.webp",
-   "bytes": 384430,
-   "sha256": "395338f7fd0cbcc58dd7ed8e008b47ee7b2ecf0688ee1787376f020d72b961a6",
+   "bytes": 511516,
+   "sha256": "0aba7dfed7398b8f891879636bf7145e43b5dac3279243690fba067be7c3bec4",
    "source": "raw/",
    "generatedBy": "textures",
    "width": 1024,
@@ -907,32 +1075,32 @@
   {
    "id": "world-height",
    "path": "world/height.bin",
-   "bytes": 2101250,
-   "sha256": "c182c355135292c39c304ee59476ea40dbab154dc464b79e6ab476329b4265d8",
+   "bytes": 1303945,
+   "sha256": "91a7d8490b7efa7e12b3ff924cb1c616b528b208a0015d5a66d51d0c3890507c",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   },
   {
    "id": "world-placements",
    "path": "world/placements.bin",
-   "bytes": 2900120,
-   "sha256": "f15d13495551024f23713f4ab483bf6422b554f27892563ed2ec07d5a30e3b45",
+   "bytes": 1257783,
+   "sha256": "2f878eea62deea2cd0482a4f36601c36fd9e6280f3c5b5a0e9334731e27079b1",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   },
   {
    "id": "world-splat",
    "path": "world/splat.bin",
-   "bytes": 4202500,
-   "sha256": "76afb92b77d60b27d63b45f75286fd62db30e898da57c29593ea865068b68a07",
+   "bytes": 1123106,
+   "sha256": "6f5d131cb6f8522927daface5ff3ac1506f7badfde3b87bbc7f2b3e350c89a11",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   },
   {
    "id": "world-world",
    "path": "world/world.json",
-   "bytes": 1239,
-   "sha256": "045fb7e8b1ee1c666da9c1e8cd138f8e7aca3e830c3d85c1859fa800ea72308e",
+   "bytes": 1354,
+   "sha256": "dbfbf2ae82a4d921231df3ec7aa4651bcb54d1ff6f3c88e1660ae81bb33fb393",
    "source": "pipeline/world.py",
    "generatedBy": "world"
   }
