@@ -1,0 +1,11 @@
+{
+  "dishes": [
+    { "id": "mackerel", "name": "고등어 초밥", "from": "mackerel", "piecesPerKg": 8, "price": 14, "cuts": 3 },
+    { "id": "seabream", "name": "참돔 초밥", "from": "seabream", "piecesPerKg": 4, "price": 26, "cuts": 3 },
+    { "id": "salmon", "name": "연어 초밥", "from": "salmon", "piecesPerKg": 3, "price": 24, "cuts": 3 },
+    { "id": "yellowtail", "name": "방어 초밥", "from": "yellowtail", "piecesPerKg": 2.4, "price": 34, "cuts": 4 },
+    { "id": "tuna", "name": "참치 대뱃살 초밥", "from": "tuna", "piecesPerKg": 0.5, "price": 62, "cuts": 4 },
+    { "id": "alfonsino", "name": "금눈돔 초밥", "from": "alfonsino", "piecesPerKg": 5, "price": 78, "cuts": 3 },
+    { "id": "urchin", "name": "성게알 군함", "from": "urchin", "piecesPerKg": 7, "price": 40, "cuts": 0 }
+  ]
+}

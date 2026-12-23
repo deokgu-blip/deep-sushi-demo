@@ -1,0 +1,84 @@
+{
+ "size": 256.0,
+ "n": 1025,
+ "hMin": -127.33523399537668,
+ "hMax": -3.2441099220965333,
+ "stride": 10,
+ "layers": {
+  "boulder": {
+   "offset": 0,
+   "count": 1343,
+   "variants": 6
+  },
+  "stone": {
+   "offset": 13430,
+   "count": 19754,
+   "variants": 6
+  },
+  "staghorn": {
+   "offset": 210970,
+   "count": 7960,
+   "variants": 3
+  },
+  "table": {
+   "offset": 290570,
+   "count": 4514,
+   "variants": 2
+  },
+  "brain": {
+   "offset": 335710,
+   "count": 3958,
+   "variants": 2
+  },
+  "lobed": {
+   "offset": 375290,
+   "count": 7966,
+   "variants": 2
+  },
+  "fan": {
+   "offset": 454950,
+   "count": 2640,
+   "variants": 2
+  },
+  "sponge": {
+   "offset": 481350,
+   "count": 1514,
+   "variants": 2
+  },
+  "softcoral": {
+   "offset": 496490,
+   "count": 16660,
+   "variants": 2
+  },
+  "anemone": {
+   "offset": 663090,
+   "count": 392,
+   "variants": 1
+  },
+  "kelp": {
+   "offset": 667010,
+   "count": 390,
+   "variants": 3
+  },
+  "grass": {
+   "offset": 670910,
+   "count": 3923,
+   "variants": 2
+  },
+  "urchin": {
+   "offset": 710140,
+   "count": 569,
+   "variants": 1
+  },
+  "starfish": {
+   "offset": 715830,
+   "count": 250,
+   "variants": 1
+  },
+  "deepcrust": {
+   "offset": 718330,
+   "count": 670,
+   "variants": 2
+  }
+ }
+}

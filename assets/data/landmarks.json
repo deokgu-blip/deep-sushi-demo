@@ -1,0 +1,13 @@
+{
+  "landmarks": [
+    { "id": "wreck", "mesh": "wreck", "look": "rust", "x": -24, "z": -36, "sinkM": 1.5, "yaw": 58, "pitch": -4, "roll": 24, "scale": 1 },
+    { "id": "whale", "mesh": "whale", "look": "bone", "x": 26, "z": -104, "sinkM": 0.25, "yaw": -35, "pitch": 0, "roll": 5, "scale": 1 },
+    { "id": "vent-a", "mesh": "vent_2", "look": "vent", "x": -48, "z": -106, "sinkM": 0.4, "yaw": 0, "pitch": 0, "roll": 0, "scale": 1.5, "smokeM": 5.4 },
+    { "id": "vent-b", "mesh": "vent_0", "look": "vent", "x": -44, "z": -110, "sinkM": 0.3, "yaw": 120, "pitch": 0, "roll": 3, "scale": 1.2, "smokeM": 4.6 },
+    { "id": "vent-c", "mesh": "vent_1", "look": "vent", "x": -52.5, "z": -111, "sinkM": 0.3, "yaw": 210, "pitch": 0, "roll": -4, "scale": 1.7, "smokeM": 6.2 },
+    { "id": "vent-d", "mesh": "vent_0", "look": "vent", "x": -47, "z": -116, "sinkM": 0.3, "yaw": 40, "pitch": 2, "roll": 0, "scale": 0.9, "smokeM": 3.4 },
+    { "id": "vent-e", "mesh": "vent_1", "look": "vent", "x": 62, "z": -112, "sinkM": 0.3, "yaw": 300, "pitch": 0, "roll": 2, "scale": 1.3, "smokeM": 5.0 }
+  ],
+  "worms": { "around": ["vent-a", "vent-b", "vent-c", "vent-d", "vent-e"], "each": 13, "fromM": 1.6, "toM": 4.6 },
+  "boat": { "x": 0, "z": 40, "yaw": 25 }
+}

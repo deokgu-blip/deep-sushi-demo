@@ -1,0 +1,940 @@
+{
+ "assets": [
+  {
+   "id": "audio-bite",
+   "path": "audio/bite.m4a",
+   "bytes": 11279,
+   "sha256": "cc4e07fe9f313a52869db519d51a06a7a04df51d651ce126c177dcbd3653e3f4",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-breath-in",
+   "path": "audio/breath-in.m4a",
+   "bytes": 11363,
+   "sha256": "dea4d34c2cf02e4e68add2e8232aa25eef47e04935ebdb7c57662d750f8e74e8",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-breath-out",
+   "path": "audio/breath-out.m4a",
+   "bytes": 18372,
+   "sha256": "79e50aaac9dc809ec6955321f4d2a607367a2985bb5cce6a506d234bf13dbe09",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-bubbles",
+   "path": "audio/bubbles.m4a",
+   "bytes": 7976,
+   "sha256": "4211031f412ee55d7abeff3885c964cc41500741d95570d5ad11ea230985bde4",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-catch",
+   "path": "audio/catch.m4a",
+   "bytes": 7317,
+   "sha256": "f4a70fa189d9b69c093101f91d1174089d009f986c5e56d5cb9c9b8c35072ab0",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-coin",
+   "path": "audio/coin.m4a",
+   "bytes": 8061,
+   "sha256": "b2e8cf71fae4426e9520dff2139bc44a94e17090977042896b676606038bc9c8",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-door",
+   "path": "audio/door.m4a",
+   "bytes": 20003,
+   "sha256": "19d8b8951cc9208ed5b58d85422ebe06db346909b7a7dcc37de402722668b54a",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-harpoon",
+   "path": "audio/harpoon.m4a",
+   "bytes": 8911,
+   "sha256": "2b7ab827c07b436f17d4f941c71fc9528d6ae36f5f37c77acdc6052bee67abc5",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-heart",
+   "path": "audio/heart.m4a",
+   "bytes": 4021,
+   "sha256": "fe0101cdc87973666005f7cbe41f44371897461ccaa6fa82a15c4b9b9317a21e",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-hit",
+   "path": "audio/hit.m4a",
+   "bytes": 4055,
+   "sha256": "9fcd9f04615475eac4bbaca3a148c1a7d8a646616c8219b355280373cc83f240",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-music-sea",
+   "path": "audio/music-sea.m4a",
+   "bytes": 781792,
+   "sha256": "6d11c5e742202d2cdf07533ec3696678006ed28b17c3ee7d31b52a8f5a4f9e9a",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-music-shop",
+   "path": "audio/music-shop.m4a",
+   "bytes": 561186,
+   "sha256": "e00d2ecc5eeff92ec2ae09c41922032305fd84e29d9598d25ee27c9fdd9bd324",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-pick",
+   "path": "audio/pick.m4a",
+   "bytes": 1990,
+   "sha256": "eb51718d1d499313dae11e36875dd4fc68b446388caf6cc189a7ad660b356312",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-plate",
+   "path": "audio/plate.m4a",
+   "bytes": 4324,
+   "sha256": "4c47c68ca63b75c002df72f32e5c89819d15fc8650ed0d75867570f24150f978",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-reel",
+   "path": "audio/reel.m4a",
+   "bytes": 7756,
+   "sha256": "dcd0a964b965f6c5690126fbe406d0518958737bac7ef120c47d2007700462f3",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-rice",
+   "path": "audio/rice.m4a",
+   "bytes": 2622,
+   "sha256": "9fe8fb6e9cd6a37b46936ac35670a7c5598bd0d3985d887ef39c8d19c92a4ea8",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-sea-deep",
+   "path": "audio/sea-deep.m4a",
+   "bytes": 266233,
+   "sha256": "221d0b37b64bf15e2f14bf945d20ca64e68f68e66a4cb492e7e5a8b1462d31d9",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-sea-shallow",
+   "path": "audio/sea-shallow.m4a",
+   "bytes": 214883,
+   "sha256": "b9c3f1cf9d73744176c3ad7ef720d7df4615b516d3863ac18365e9d857a20374",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-shop-night",
+   "path": "audio/shop-night.m4a",
+   "bytes": 212214,
+   "sha256": "dbeeaa3547545037815e230d3cd8532a1ab48ec8ddd928ec58fb05626235f448",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-slice",
+   "path": "audio/slice.m4a",
+   "bytes": 4755,
+   "sha256": "d787be9ac5a7c1ac00a0866cfde4ce2ad23b4a18698a5d9e63fd96a93cb08d20",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-snap",
+   "path": "audio/snap.m4a",
+   "bytes": 5347,
+   "sha256": "cee5a53e0b9e04750141cb1ea1a559a11b05c1fbcdb1ff885a50b6931ad4435f",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-splash",
+   "path": "audio/splash.m4a",
+   "bytes": 23316,
+   "sha256": "0d2397e49b7563ddae870a8af3ae7f3a98412d2012d1cec80231b0ba7caf7dc9",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "audio-wrong",
+   "path": "audio/wrong.m4a",
+   "bytes": 2905,
+   "sha256": "cf6b673a50d7ee5b8808b65902d09ccde96a768740c3543e24afc9a0f5d11e12",
+   "source": "pipeline/audio.py",
+   "generatedBy": "audio"
+  },
+  {
+   "id": "data-colliders",
+   "path": "data/colliders.json",
+   "bytes": 66444,
+   "sha256": "2bef58c1ec4ad82fda2a46334ea921d40a8ebf9b08ff182d78f87594d28b1f82",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-dishes",
+   "path": "data/dishes.json",
+   "bytes": 825,
+   "sha256": "0cc33c4c8f296b25197773ce965718001de20e15920982372b0ab09a350c608f",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-gear",
+   "path": "data/gear.json",
+   "bytes": 1148,
+   "sha256": "c2dc753a36237444429ced97ae5e2d29206ef1fede50f0fa5f4a63ec5194bebb",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-landmarks",
+   "path": "data/landmarks.json",
+   "bytes": 1241,
+   "sha256": "df51ea9c6939f3f757e9d93346e6cb79beccb850a16ea3766a65f1709fcadfdd",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "data-species",
+   "path": "data/species.json",
+   "bytes": 3038,
+   "sha256": "11a20b9fa0686fdd45c5081fe37d6e094ead762463ee28e496750558072d6fd5",
+   "source": "pipeline/",
+   "generatedBy": "data"
+  },
+  {
+   "id": "fonts-pretendard-500",
+   "path": "fonts/pretendard-500.woff2",
+   "bytes": 48904,
+   "sha256": "b734f471e3dbc4f20d86bb9d4e0d41d60c8189a244896b70b167055163590660",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "fonts-pretendard-700",
+   "path": "fonts/pretendard-700.woff2",
+   "bytes": 48904,
+   "sha256": "aaf8814112757fbd2eb6523fb32e39cf584f4dda9f52b9a0b256077eba29d54d",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "fonts-pretendard-800",
+   "path": "fonts/pretendard-800.woff2",
+   "bytes": 49148,
+   "sha256": "52055ce80fa35e384d5a8cac275212b54f7b536f91ce64d395092efefaa7a2b5",
+   "source": "fonts",
+   "generatedBy": "fonts"
+  },
+  {
+   "id": "models-fish",
+   "path": "models/fish.glb",
+   "bytes": 597548,
+   "sha256": "47aabadff6c23a582944c75f9dc63881b4bc910823b0d63af26c2869f6120454",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-flora",
+   "path": "models/flora.glb",
+   "bytes": 2186956,
+   "sha256": "480ae8ab8e555cce2b6a1fc2d5cd31126b14b783366c96cb689783a4c6d1d3b8",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-gear",
+   "path": "models/gear.glb",
+   "bytes": 751628,
+   "sha256": "f6103c6af46b7a7acb27d41fb6fa5c4d370082c01475f705929c2a71ab904038",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest0",
+   "path": "models/guest0.glb",
+   "bytes": 701216,
+   "sha256": "5d028c2b7410cdbb728193c67bcb95fbaccce53bbc7f8c3f6486d9281ba7c9d5",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest1",
+   "path": "models/guest1.glb",
+   "bytes": 630976,
+   "sha256": "e5d8d9e09eedc8db998fb9119f031caff014adc4e3f7f61b111e6d70fd406d21",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest2",
+   "path": "models/guest2.glb",
+   "bytes": 786680,
+   "sha256": "fd374314eb47cbb8633187a0fa02e75aa1cc0b4358d233c206ecd26d7e0278dc",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest3",
+   "path": "models/guest3.glb",
+   "bytes": 586932,
+   "sha256": "cdc14306d5a7e812c819dd20a68b9dab8ef6383dbbb3d3b6f609da7fc52fc395",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest4",
+   "path": "models/guest4.glb",
+   "bytes": 942600,
+   "sha256": "3f195eb4075d06f0f6e59da2d3f6d073fc63e1b48959f549125c47f7a32f6405",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-guest5",
+   "path": "models/guest5.glb",
+   "bytes": 820920,
+   "sha256": "9c2eb9833cc14f5ed4277c2212265ee3a47dd5e9e03d5d75c10fe7c059243629",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-kitchen",
+   "path": "models/kitchen.glb",
+   "bytes": 800556,
+   "sha256": "f4a01e21e8dc5ed12b0fd27ad97b85f9680d797cddb9db311e972d5c4c963cbd",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-props",
+   "path": "models/props.glb",
+   "bytes": 2239084,
+   "sha256": "10a599a8c38040e8289ece3e1b2a5d11e4c995ce10d3dc5cb0b3676d1b65a297",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "models-sushi",
+   "path": "models/sushi.glb",
+   "bytes": 2080060,
+   "sha256": "73763bd0e90230c0788b798397e501d2538b79714099ac1d3519bfceb0d62b37",
+   "source": "pipeline/blender/",
+   "generatedBy": "models"
+  },
+  {
+   "id": "textures-cliff-a",
+   "path": "textures/cliff-a.webp",
+   "bytes": 502368,
+   "sha256": "85ce45c276353f5501bf7f26c51de1605500a81ad9cf86366974b99aec0096f0",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-cliff-b",
+   "path": "textures/cliff-b.webp",
+   "bytes": 396400,
+   "sha256": "e49d10d84cf302a0f16a77574a473d20525a7e2abc39a8298eb90364bc21db31",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-detail-brain",
+   "path": "textures/detail-brain.webp",
+   "bytes": 238960,
+   "sha256": "3ee461a8b8349b028263ad7c75046bc726d3d1dd25a34f8667f0ca253b54115a",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-detail-polyp",
+   "path": "textures/detail-polyp.webp",
+   "bytes": 214630,
+   "sha256": "690be9ea6c46f6acf7fea4fe2e4d4be81bb57168dcae766b3ca72a9782a48f06",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-detail-skin",
+   "path": "textures/detail-skin.webp",
+   "bytes": 174854,
+   "sha256": "4409aea35f89b42d812aba40be463c5994c4d11a4e6dfb1c63a1812033353187",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 512,
+   "height": 512
+  },
+  {
+   "id": "textures-fish-alfonsino-a",
+   "path": "textures/fish-alfonsino-a.webp",
+   "bytes": 79854,
+   "sha256": "1909d8df710bb1b8ab1a9f938133acb653160fe42e08d204f239a826a348df4e",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-alfonsino-b",
+   "path": "textures/fish-alfonsino-b.webp",
+   "bytes": 163506,
+   "sha256": "bbc05b7373507846f4b2217d2b074951a4379e9bae566f8e48ca8146f02034d7",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-butterfly-a",
+   "path": "textures/fish-butterfly-a.webp",
+   "bytes": 84302,
+   "sha256": "f43e0c0c6b7d93c5550622b5665a966c345d0339bc44e92a08565eaf92b518f9",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-butterfly-b",
+   "path": "textures/fish-butterfly-b.webp",
+   "bytes": 138156,
+   "sha256": "70772bd7daeaeea55eefa42e03787afd8d837e15888261e61378802760d61029",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-clown-a",
+   "path": "textures/fish-clown-a.webp",
+   "bytes": 81212,
+   "sha256": "c34fb7206ac0aa2e05b4bc9fba39c09d9b7e58ec47876e22b12a113325833d80",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-clown-b",
+   "path": "textures/fish-clown-b.webp",
+   "bytes": 128590,
+   "sha256": "935015d466af49629cf6600c8c43f75f15367c29fbca170317fab15ce9bfa797",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-damsel-a",
+   "path": "textures/fish-damsel-a.webp",
+   "bytes": 74742,
+   "sha256": "9a5eb40eb0121ebd261b8c8cd4c07db1de394e03bdf9013d4c5dd3440e24f6ce",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-damsel-b",
+   "path": "textures/fish-damsel-b.webp",
+   "bytes": 130062,
+   "sha256": "5a889802c88201ae249e99c9fe07ee92409673f98795440892672d8db91a8573",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-mackerel-a",
+   "path": "textures/fish-mackerel-a.webp",
+   "bytes": 81980,
+   "sha256": "83a47d4e1f5a379d2d9c4aa8eff0231885c0b5bcc52ae470ea0deb1e4d6412b3",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-mackerel-b",
+   "path": "textures/fish-mackerel-b.webp",
+   "bytes": 187298,
+   "sha256": "5f73ffaa7e351461ab67670ac1f5c2dc58c32f1ba9dc9c0b46652d9469fa3892",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-salmon-a",
+   "path": "textures/fish-salmon-a.webp",
+   "bytes": 79064,
+   "sha256": "438e671b97d3c5a56a101ab98cb3a2fa050a5d335ce1dc384bbd47d5d0989640",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-salmon-b",
+   "path": "textures/fish-salmon-b.webp",
+   "bytes": 193678,
+   "sha256": "bf72dcc78a9be87f60cfd678b368f551ff10c874a5c628b33a6a64c07b9865f7",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-seabream-a",
+   "path": "textures/fish-seabream-a.webp",
+   "bytes": 92416,
+   "sha256": "5c56047bd742970f0bcde7be573db2faa0a2da3f7eab7b611bac0b8c86de8683",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-seabream-b",
+   "path": "textures/fish-seabream-b.webp",
+   "bytes": 166284,
+   "sha256": "138a6db56a017f696be765d6a93d28c38b322dcf94ee22426178b986b398ddb1",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-shark-a",
+   "path": "textures/fish-shark-a.webp",
+   "bytes": 39288,
+   "sha256": "d118a683b014900570d34bcd61b223d3da853640c187406602a87e17c1799808",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-shark-b",
+   "path": "textures/fish-shark-b.webp",
+   "bytes": 80068,
+   "sha256": "364c155a26d63615deabc47d13d50f23891b60bec412fc7e0a92826e31ef2494",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-tuna-a",
+   "path": "textures/fish-tuna-a.webp",
+   "bytes": 54012,
+   "sha256": "a13cfbd57bf64bf6f82d4fa101cb022b103c5177a06a91b1f6ff9bd6fc09ea83",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-tuna-b",
+   "path": "textures/fish-tuna-b.webp",
+   "bytes": 192960,
+   "sha256": "c9d5ab976e905631d9097bccdeeef2b6b3fbc7ca137f04322bf451101d3b1599",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-yellowtail-a",
+   "path": "textures/fish-yellowtail-a.webp",
+   "bytes": 82388,
+   "sha256": "8be0685b03da3fed989ad0bfd694bbb57cc0f655aad9782e83a2f8c68fcb3ff8",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-fish-yellowtail-b",
+   "path": "textures/fish-yellowtail-b.webp",
+   "bytes": 197604,
+   "sha256": "7b8501cf451353418b9a3ba42c785adce6eaac5fbcc14d259dbb95584b100d78",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-flesh-alfonsino-a",
+   "path": "textures/flesh-alfonsino-a.webp",
+   "bytes": 7150,
+   "sha256": "c1e2761dcfc88ead9a49e93693dbea9654273079e1a62aa73aa55ccec047477b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-alfonsino-b",
+   "path": "textures/flesh-alfonsino-b.webp",
+   "bytes": 14618,
+   "sha256": "83ed86c9d3c725cad76ad7cc6665856a92d347873423081ca46b60731b006e2b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-mackerel-a",
+   "path": "textures/flesh-mackerel-a.webp",
+   "bytes": 11598,
+   "sha256": "92f4656e136162435d322a9a82509462a1b3581d0e1bf254fd1c54268bbfdfe1",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-mackerel-b",
+   "path": "textures/flesh-mackerel-b.webp",
+   "bytes": 69660,
+   "sha256": "12101deb81e66eab78badc12f4fe76c0737743801ca1900ed73f26bf942e8604",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-nori-a",
+   "path": "textures/flesh-nori-a.webp",
+   "bytes": 34200,
+   "sha256": "46269363d09e769896005789c72a064912262d7b217f0e6e4d34527df88f6613",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-nori-b",
+   "path": "textures/flesh-nori-b.webp",
+   "bytes": 129946,
+   "sha256": "6d64f4d2d5b19e24ec39a388ecf14b42fba7f56a01cf4312c8be40ce915391b4",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-salmon-a",
+   "path": "textures/flesh-salmon-a.webp",
+   "bytes": 17550,
+   "sha256": "892cabcda8d978ee047631951258ca7bcb5f151ae8a5b1c148e408518909709e",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-salmon-b",
+   "path": "textures/flesh-salmon-b.webp",
+   "bytes": 44274,
+   "sha256": "5fd92705e3c488a0aeb2a508cdd4a7cada1b5c5f55b673b6a31c887914a6bd54",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-seabream-a",
+   "path": "textures/flesh-seabream-a.webp",
+   "bytes": 7850,
+   "sha256": "a6d31164d6cb30d0e334745a7b57b935a2efd9d48feb76123be1e3d94021a471",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-seabream-b",
+   "path": "textures/flesh-seabream-b.webp",
+   "bytes": 14446,
+   "sha256": "e4ef0bc6658a870df95d1c591c964b671acc1d60303e5b53d1d52693e4c35f6b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-tuna-a",
+   "path": "textures/flesh-tuna-a.webp",
+   "bytes": 31342,
+   "sha256": "570ed88073d20a184bad3bbf69a3f551f61c94f6988465a32ba133753a9a7a4b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-tuna-b",
+   "path": "textures/flesh-tuna-b.webp",
+   "bytes": 65272,
+   "sha256": "06db0e8bfb7bf2b02b88c33c4ee38a933ecabb3ed15e24d4420f5e7b4bd46611",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-urchin-a",
+   "path": "textures/flesh-urchin-a.webp",
+   "bytes": 35890,
+   "sha256": "19e0c54d2fa904dd754663198bc38a02851b767f78bec1dd7c67ba6a57d7284b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-urchin-b",
+   "path": "textures/flesh-urchin-b.webp",
+   "bytes": 133744,
+   "sha256": "32e7589d87ea4b246e967e9f785ce15c0554fe0938b6103bdebccec241572067",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-yellowtail-a",
+   "path": "textures/flesh-yellowtail-a.webp",
+   "bytes": 8050,
+   "sha256": "53305a0ebd9fbaab3802efa5c605605841525f16fce18bbb1f2f09fc8857f5d9",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-flesh-yellowtail-b",
+   "path": "textures/flesh-yellowtail-b.webp",
+   "bytes": 14338,
+   "sha256": "beeb3387129a89aa26b3ad9b3fd6acb10760f269822518be80894a217db167f5",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 768,
+   "height": 320
+  },
+  {
+   "id": "textures-gravel-a",
+   "path": "textures/gravel-a.webp",
+   "bytes": 600182,
+   "sha256": "f4ddcff7aee289434a53386c7308c89163e458d39ecd5e0deb38dad603c2f65a",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-gravel-b",
+   "path": "textures/gravel-b.webp",
+   "bytes": 881700,
+   "sha256": "22effe85064fff9646083c62fdbeda333ba863dee2cfb9f385b98561813750e7",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-kitchen-env",
+   "path": "textures/kitchen-env.webp",
+   "bytes": 306432,
+   "sha256": "980ad4967e203459d3146593d52c61b6b4f963c9de67a6e210f6a2d531fb349c",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 512
+  },
+  {
+   "id": "textures-kitchen-mid-rough",
+   "path": "textures/kitchen-mid-rough.webp",
+   "bytes": 10620,
+   "sha256": "38b1d41f71925eedf17e517ad3c00dff0e33c73b1e18809f46be358bd2940404",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 512,
+   "height": 256
+  },
+  {
+   "id": "textures-kitchen-mid",
+   "path": "textures/kitchen-mid.webp",
+   "bytes": 118246,
+   "sha256": "fdd429fc90e846b32dfb63f7c781ddf9797168df196c4b4e473e054d37df9a6e",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 2048,
+   "height": 1024
+  },
+  {
+   "id": "textures-kitchen-near-rough",
+   "path": "textures/kitchen-near-rough.webp",
+   "bytes": 12486,
+   "sha256": "10be73c507ffb6c6daf32d91b2449185ad49e6c8b96b657e4a032a1db1792890",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 512
+  },
+  {
+   "id": "textures-kitchen-near",
+   "path": "textures/kitchen-near.webp",
+   "bytes": 484704,
+   "sha256": "8a8675572329e94ebc98e4cd55dae8987cfae96696974e19d7f630f53122e05b",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 4096,
+   "height": 2048
+  },
+  {
+   "id": "textures-kitchen-room-rough",
+   "path": "textures/kitchen-room-rough.webp",
+   "bytes": 4936,
+   "sha256": "00da4ab19df17d990d3a05abf4200fdb923b6f30bc4f18afd4832394bbed03b9",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 512
+  },
+  {
+   "id": "textures-kitchen-room",
+   "path": "textures/kitchen-room.webp",
+   "bytes": 279840,
+   "sha256": "24089632ba8aabe6a1230d8586b49b0f20c8f12e47fa1753b543caa7e0fd69bf",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 4096,
+   "height": 2048
+  },
+  {
+   "id": "textures-reefrock-a",
+   "path": "textures/reefrock-a.webp",
+   "bytes": 523812,
+   "sha256": "e725a410ae293114d309283cc9986e49369c5fd86c76c63be268d7f1148505ca",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-reefrock-b",
+   "path": "textures/reefrock-b.webp",
+   "bytes": 384430,
+   "sha256": "395338f7fd0cbcc58dd7ed8e008b47ee7b2ecf0688ee1787376f020d72b961a6",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-rust-a",
+   "path": "textures/rust-a.webp",
+   "bytes": 465264,
+   "sha256": "156e10145a2f4a777f1781f830511dd77eb2444ee980263d205b6a2949168241",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-rust-b",
+   "path": "textures/rust-b.webp",
+   "bytes": 347942,
+   "sha256": "f848643cad2cb8ccfde08129778bd569d0400036a54ab29ffeb4323d4e008241",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-sand-a",
+   "path": "textures/sand-a.webp",
+   "bytes": 524006,
+   "sha256": "5969fe0decab757790085d161b39d42dcfad9fda79975b12b06862cdd3eafc90",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "textures-sand-b",
+   "path": "textures/sand-b.webp",
+   "bytes": 249770,
+   "sha256": "b35d4f208dc80cee9f0bfc6a350d3e7311588cfd3637b27a3525b90b2d428b40",
+   "source": "raw/",
+   "generatedBy": "textures",
+   "width": 1024,
+   "height": 1024
+  },
+  {
+   "id": "world-height",
+   "path": "world/height.bin",
+   "bytes": 2101250,
+   "sha256": "c182c355135292c39c304ee59476ea40dbab154dc464b79e6ab476329b4265d8",
+   "source": "pipeline/world.py",
+   "generatedBy": "world"
+  },
+  {
+   "id": "world-placements",
+   "path": "world/placements.bin",
+   "bytes": 2900120,
+   "sha256": "f15d13495551024f23713f4ab483bf6422b554f27892563ed2ec07d5a30e3b45",
+   "source": "pipeline/world.py",
+   "generatedBy": "world"
+  },
+  {
+   "id": "world-splat",
+   "path": "world/splat.bin",
+   "bytes": 4202500,
+   "sha256": "76afb92b77d60b27d63b45f75286fd62db30e898da57c29593ea865068b68a07",
+   "source": "pipeline/world.py",
+   "generatedBy": "world"
+  },
+  {
+   "id": "world-world",
+   "path": "world/world.json",
+   "bytes": 1239,
+   "sha256": "045fb7e8b1ee1c666da9c1e8cd138f8e7aca3e830c3d85c1859fa800ea72308e",
+   "source": "pipeline/world.py",
+   "generatedBy": "world"
+  }
+ ]
+}
