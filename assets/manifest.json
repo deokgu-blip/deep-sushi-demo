@@ -219,32 +219,32 @@
   {
    "id": "data-species",
    "path": "data/species.json",
-   "bytes": 4414,
-   "sha256": "eb3bea97813b4449442a1cf429a540a7764596357c0abaa936eb84824cfa736c",
+   "bytes": 4425,
+   "sha256": "b969795c4d7aae10286e146beef9b1bbbb9478f66372747ee898ff6de4451ef3",
    "source": "pipeline/",
    "generatedBy": "data"
   },
   {
    "id": "fonts-pretendard-500",
    "path": "fonts/pretendard-500.woff2",
-   "bytes": 50600,
-   "sha256": "176562cd7ced068af58c65a5dee33440a9c198143c8d95bc6d9f9a8c92245240",
+   "bytes": 51104,
+   "sha256": "8774e1caa22a8795d59a3f14b024dc5f7ff80f1d99b0188dae3a3c34bad5fec6",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-700",
    "path": "fonts/pretendard-700.woff2",
-   "bytes": 50612,
-   "sha256": "303441f83c07fb696a767ddbd8e12f07dd9c16c2d16a9b12e687de36d43a4725",
+   "bytes": 51116,
+   "sha256": "05185ef725f1465cf439cb94b109150b703e7c2052c833e6193adf0e42057bb8",
    "source": "fonts",
    "generatedBy": "fonts"
   },
   {
    "id": "fonts-pretendard-800",
    "path": "fonts/pretendard-800.woff2",
-   "bytes": 50744,
-   "sha256": "da5100e5d4c347ffdb9ff5b6359148bb8e5ec2d1f8a47f6086bec772a97e55da",
+   "bytes": 51368,
+   "sha256": "94160df19d24837388c941450ddc1b3ddc75110d64469bbe7797d37bc9111d9e",
    "source": "fonts",
    "generatedBy": "fonts"
   },
