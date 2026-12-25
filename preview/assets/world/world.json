@@ -1,0 +1,123 @@
+{
+ "size": 256.0,
+ "n": 1025,
+ "rows": 1409,
+ "zMin": -224.0,
+ "hMin": -200.02696162003645,
+ "hMax": -3.2441099220965333,
+ "stride": 10,
+ "layers": {
+  "boulder": {
+   "offset": 0,
+   "count": 2058,
+   "variants": 6
+  },
+  "stone": {
+   "offset": 20580,
+   "count": 21942,
+   "variants": 6
+  },
+  "staghorn": {
+   "offset": 240000,
+   "count": 7960,
+   "variants": 3
+  },
+  "table": {
+   "offset": 319600,
+   "count": 4514,
+   "variants": 2
+  },
+  "brain": {
+   "offset": 364740,
+   "count": 3958,
+   "variants": 2
+  },
+  "lobed": {
+   "offset": 404320,
+   "count": 7966,
+   "variants": 2
+  },
+  "fan": {
+   "offset": 483980,
+   "count": 3158,
+   "variants": 2
+  },
+  "sponge": {
+   "offset": 515560,
+   "count": 1905,
+   "variants": 2
+  },
+  "softcoral": {
+   "offset": 534610,
+   "count": 18886,
+   "variants": 2
+  },
+  "anemone": {
+   "offset": 723470,
+   "count": 1570,
+   "variants": 1
+  },
+  "kelp": {
+   "offset": 739170,
+   "count": 600,
+   "variants": 3
+  },
+  "grass": {
+   "offset": 745170,
+   "count": 3923,
+   "variants": 2
+  },
+  "urchin": {
+   "offset": 784400,
+   "count": 569,
+   "variants": 1
+  },
+  "starfish": {
+   "offset": 790090,
+   "count": 250,
+   "variants": 1
+  },
+  "deepcrust": {
+   "offset": 792590,
+   "count": 2651,
+   "variants": 2
+  },
+  "abalone": {
+   "offset": 819100,
+   "count": 103,
+   "variants": 1
+  },
+  "conch": {
+   "offset": 820130,
+   "count": 143,
+   "variants": 1
+  },
+  "clam": {
+   "offset": 821560,
+   "count": 229,
+   "variants": 1
+  },
+  "miyeok": {
+   "offset": 823850,
+   "count": 235,
+   "variants": 2
+  },
+  "glowcoral": {
+   "offset": 826200,
+   "count": 3307,
+   "variants": 2
+  }
+ },
+ "quant": [
+  256.0,
+  140.0,
+  140.0,
+  8000.0,
+  32000.0,
+  32000.0,
+  32000.0,
+  5000.0,
+  100.0,
+  32000.0
+ ]
+}

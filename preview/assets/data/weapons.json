@@ -1,0 +1,37 @@
+{
+  "guns": [
+    {"id": "rifle", "name": "수중 소총", "kind": "bullet", "damage": 15, "pellets": 1, "spread": 0, "mag": 8, "rangeM": 26, "coolSec": 0.42, "weight": 5, "aimRad": 0.02},
+    {"id": "shotgun", "name": "삼연발 산탄총", "kind": "bullet", "damage": 13, "pellets": 3, "spread": 0.05, "mag": 6, "rangeM": 10, "coolSec": 0.75, "weight": 3, "aimRad": 0.03},
+    {"id": "sniper", "name": "저격총", "kind": "bullet", "damage": 42, "pellets": 1, "spread": 0, "mag": 3, "rangeM": 60, "coolSec": 1.1, "weight": 1, "aimRad": 0.006},
+    {"id": "dart", "name": "수면 다트총", "kind": "sleep", "damage": 0, "pellets": 1, "spread": 0, "mag": 5, "rangeM": 18, "coolSec": 0.6, "weight": 2, "aimRad": 0.03},
+    {"id": "net", "name": "그물총", "kind": "net", "damage": 0, "pellets": 1, "spread": 0, "mag": 3, "rangeM": 11, "coolSec": 1.0, "weight": 2, "aimRad": 0.05}
+  ],
+  "melee": [
+    {"id": "knife", "name": "잠수칼", "damage": 8, "charged": 18, "reachM": 1.9, "coolSec": 0.34, "knock": 0.8, "weight": 0},
+    {"id": "bat", "name": "야구 방망이", "damage": 11, "charged": 30, "reachM": 2.2, "coolSec": 0.5, "knock": 5, "weight": 3},
+    {"id": "sabre", "name": "해적 커틀러스", "damage": 19, "charged": 46, "reachM": 2.3, "coolSec": 0.4, "knock": 1.6, "weight": 2}
+  ],
+  "tips": [
+    {"id": "power", "name": "강화 작살촉", "bonus": 8, "effect": "none", "chance": 1, "weight": 4},
+    {"id": "poison", "name": "독 작살촉", "bonus": 3, "effect": "poison", "chance": 1, "weight": 3},
+    {"id": "shock", "name": "전기 작살촉", "bonus": 2, "effect": "stun", "chance": 0.65, "weight": 3},
+    {"id": "sleep", "name": "수면 작살촉", "bonus": 0, "effect": "sleep", "chance": 0.45, "weight": 2}
+  ],
+  "mats": [
+    {"id": "iron", "name": "고철", "weight": 5, "gold": 35},
+    {"id": "rope", "name": "밧줄", "weight": 4, "gold": 30},
+    {"id": "wood", "name": "나무", "weight": 4, "gold": 25},
+    {"id": "copper", "name": "구리", "weight": 2, "gold": 70}
+  ],
+  "craft": [
+    {"id": "bat", "prints": 1, "gold": 90, "mats": {"wood": 3}},
+    {"id": "sabre", "prints": 2, "gold": 380, "mats": {"iron": 4, "copper": 1}},
+    {"id": "rifle", "prints": 2, "gold": 180, "mats": {"iron": 3, "rope": 1}},
+    {"id": "net", "prints": 2, "gold": 240, "mats": {"rope": 4, "iron": 1}},
+    {"id": "dart", "prints": 2, "gold": 260, "mats": {"copper": 2, "rope": 2}},
+    {"id": "shotgun", "prints": 3, "gold": 320, "mats": {"iron": 4, "wood": 2}},
+    {"id": "sniper", "prints": 2, "gold": 700, "mats": {"iron": 5, "copper": 3}}
+  ],
+  "maxLv": 5,
+  "lvDamage": 0.22
+}
