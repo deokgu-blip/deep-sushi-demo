@@ -2981,14 +2981,6 @@
    "height": 192
   },
   {
-   "id": "ui-emblem",
-   "path": "ui/emblem.svg",
-   "bytes": 1047,
-   "sha256": "8b0a9733db16d49047f5eb5a159f8216b8da9974113a796810dafe578dd12a20",
-   "source": "pipeline/blender/icons.py",
-   "generatedBy": "ui"
-  },
-  {
    "id": "ui-fish-abalone",
    "path": "ui/fish-abalone.webp",
    "bytes": 8558,
