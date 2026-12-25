@@ -1,110 +1,117 @@
 {
  "size": 256.0,
  "n": 1025,
- "hMin": -127.33523399537668,
+ "rows": 1409,
+ "zMin": -224.0,
+ "hMin": -200.02696162003645,
  "hMax": -3.2441099220965333,
  "stride": 10,
  "layers": {
   "boulder": {
    "offset": 0,
-   "count": 1343,
+   "count": 2058,
    "variants": 6
   },
   "stone": {
-   "offset": 13430,
-   "count": 19754,
+   "offset": 20580,
+   "count": 21942,
    "variants": 6
   },
   "staghorn": {
-   "offset": 210970,
+   "offset": 240000,
    "count": 7960,
    "variants": 3
   },
   "table": {
-   "offset": 290570,
+   "offset": 319600,
    "count": 4514,
    "variants": 2
   },
   "brain": {
-   "offset": 335710,
+   "offset": 364740,
    "count": 3958,
    "variants": 2
   },
   "lobed": {
-   "offset": 375290,
+   "offset": 404320,
    "count": 7966,
    "variants": 2
   },
   "fan": {
-   "offset": 454950,
-   "count": 2640,
+   "offset": 483980,
+   "count": 3158,
    "variants": 2
   },
   "sponge": {
-   "offset": 481350,
-   "count": 1514,
+   "offset": 515560,
+   "count": 1905,
    "variants": 2
   },
   "softcoral": {
-   "offset": 496490,
-   "count": 16660,
+   "offset": 534610,
+   "count": 18886,
    "variants": 2
   },
   "anemone": {
-   "offset": 663090,
-   "count": 392,
+   "offset": 723470,
+   "count": 1570,
    "variants": 1
   },
   "kelp": {
-   "offset": 667010,
-   "count": 390,
+   "offset": 739170,
+   "count": 600,
    "variants": 3
   },
   "grass": {
-   "offset": 670910,
+   "offset": 745170,
    "count": 3923,
    "variants": 2
   },
   "urchin": {
-   "offset": 710140,
+   "offset": 784400,
    "count": 569,
    "variants": 1
   },
   "starfish": {
-   "offset": 715830,
+   "offset": 790090,
    "count": 250,
    "variants": 1
   },
   "deepcrust": {
-   "offset": 718330,
-   "count": 670,
+   "offset": 792590,
+   "count": 2651,
    "variants": 2
   },
   "abalone": {
-   "offset": 725030,
+   "offset": 819100,
    "count": 103,
    "variants": 1
   },
   "conch": {
-   "offset": 726060,
+   "offset": 820130,
    "count": 143,
    "variants": 1
   },
   "clam": {
-   "offset": 727490,
+   "offset": 821560,
    "count": 229,
    "variants": 1
   },
   "miyeok": {
-   "offset": 729780,
+   "offset": 823850,
    "count": 235,
+   "variants": 2
+  },
+  "glowcoral": {
+   "offset": 826200,
+   "count": 3307,
    "variants": 2
   }
  },
  "quant": [
   256.0,
-  256.0,
-  256.0,
+  140.0,
+  140.0,
   8000.0,
   32000.0,
   32000.0,

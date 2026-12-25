@@ -1,10 +1,257 @@
 {
-  "gear": [
-    {"id": "tank", "name": "산소통", "unit": "초", "levels": [{"value": 95, "cost": 0}, {"value": 112, "cost": 120}, {"value": 130, "cost": 260}, {"value": 152, "cost": 480}, {"value": 175, "cost": 760}, {"value": 202, "cost": 1200}, {"value": 230, "cost": 1900}, {"value": 262, "cost": 2900}, {"value": 300, "cost": 4200}]},
-    {"id": "suit", "name": "잠수복", "unit": "m", "levels": [{"value": 60, "cost": 0}, {"value": 100, "cost": 140}, {"value": 160, "cost": 380}, {"value": 240, "cost": 700}, {"value": 330, "cost": 1300}, {"value": 480, "cost": 2300}, {"value": 700, "cost": 3800}]},
-    {"id": "harpoon", "name": "작살총", "unit": "피해", "levels": [{"value": 10, "cost": 0}, {"value": 13, "cost": 140}, {"value": 17, "cost": 320}, {"value": 20, "cost": 560}, {"value": 24, "cost": 900}, {"value": 28, "cost": 1500}, {"value": 32, "cost": 2300}, {"value": 36, "cost": 3500}, {"value": 40, "cost": 5000}]},
-    {"id": "bag", "name": "채집망", "unit": "kg", "levels": [{"value": 14, "cost": 0}, {"value": 20, "cost": 90}, {"value": 28, "cost": 220}, {"value": 42, "cost": 420}, {"value": 60, "cost": 760}, {"value": 110, "cost": 1400}, {"value": 220, "cost": 2600}]},
-    {"id": "fins", "name": "오리발", "unit": "m/s", "levels": [{"value": 3.0, "cost": 0}, {"value": 3.3, "cost": 120}, {"value": 3.6, "cost": 260}, {"value": 3.95, "cost": 560}, {"value": 4.3, "cost": 1000}]},
-    {"id": "lamp", "name": "수중등", "unit": "밝기", "levels": [{"value": 1, "cost": 0}, {"value": 1.25, "cost": 120}, {"value": 1.5, "cost": 300}, {"value": 1.85, "cost": 620}, {"value": 2.2, "cost": 1100}]}
-  ]
+ "gear": [
+  {
+   "id": "tank",
+   "name": "산소통",
+   "unit": "초",
+   "levels": [
+    {
+     "value": 165,
+     "cost": 0
+    },
+    {
+     "value": 174,
+     "cost": 250
+    },
+    {
+     "value": 184,
+     "cost": 550
+    },
+    {
+     "value": 196,
+     "cost": 1010
+    },
+    {
+     "value": 212,
+     "cost": 1600
+    },
+    {
+     "value": 230,
+     "cost": 2160
+    },
+    {
+     "value": 252,
+     "cost": 3420
+    },
+    {
+     "value": 280,
+     "cost": 4350
+    },
+    {
+     "value": 312,
+     "cost": 6300
+    },
+    {
+     "value": 354,
+     "cost": 9600
+    },
+    {
+     "value": 400,
+     "cost": 13800
+    }
+   ]
+  },
+  {
+   "id": "suit",
+   "name": "잠수복",
+   "unit": "m",
+   "levels": [
+    {
+     "value": 60,
+     "cost": 0
+    },
+    {
+     "value": 100,
+     "cost": 290
+    },
+    {
+     "value": 160,
+     "cost": 800
+    },
+    {
+     "value": 240,
+     "cost": 1470
+    },
+    {
+     "value": 330,
+     "cost": 2340
+    },
+    {
+     "value": 480,
+     "cost": 3450
+    },
+    {
+     "value": 700,
+     "cost": 5700
+    },
+    {
+     "value": 1100,
+     "cost": 8700
+    },
+    {
+     "value": 1650,
+     "cost": 12600
+    }
+   ]
+  },
+  {
+   "id": "harpoon",
+   "name": "작살총",
+   "unit": "피해",
+   "levels": [
+    {
+     "value": 10,
+     "cost": 0
+    },
+    {
+     "value": 13,
+     "cost": 290
+    },
+    {
+     "value": 17,
+     "cost": 670
+    },
+    {
+     "value": 20,
+     "cost": 1180
+    },
+    {
+     "value": 24,
+     "cost": 1620
+    },
+    {
+     "value": 28,
+     "cost": 2700
+    },
+    {
+     "value": 32,
+     "cost": 3450
+    },
+    {
+     "value": 36,
+     "cost": 5250
+    },
+    {
+     "value": 40,
+     "cost": 7500
+    }
+   ]
+  },
+  {
+   "id": "bag",
+   "name": "채집망",
+   "unit": "kg",
+   "levels": [
+    {
+     "value": 28,
+     "cost": 0
+    },
+    {
+     "value": 34,
+     "cost": 190
+    },
+    {
+     "value": 42,
+     "cost": 460
+    },
+    {
+     "value": 54,
+     "cost": 880
+    },
+    {
+     "value": 74,
+     "cost": 1600
+    },
+    {
+     "value": 115,
+     "cost": 2520
+    },
+    {
+     "value": 220,
+     "cost": 3900
+    }
+   ]
+  },
+  {
+   "id": "fins",
+   "name": "오리발",
+   "unit": "m/s",
+   "levels": [
+    {
+     "value": 3.0,
+     "cost": 0
+    },
+    {
+     "value": 3.3,
+     "cost": 250
+    },
+    {
+     "value": 3.6,
+     "cost": 550
+    },
+    {
+     "value": 3.95,
+     "cost": 1180
+    },
+    {
+     "value": 4.3,
+     "cost": 1800
+    }
+   ]
+  },
+  {
+   "id": "lamp",
+   "name": "수중등",
+   "unit": "밝기",
+   "levels": [
+    {
+     "value": 1,
+     "cost": 0
+    },
+    {
+     "value": 1.25,
+     "cost": 250
+    },
+    {
+     "value": 1.5,
+     "cost": 630
+    },
+    {
+     "value": 1.85,
+     "cost": 1300
+    },
+    {
+     "value": 2.2,
+     "cost": 1980
+    }
+   ]
+  },
+  {
+   "id": "glow",
+   "name": "몸 조명",
+   "unit": "밝기",
+   "levels": [
+    {
+     "value": 1,
+     "cost": 0
+    },
+    {
+     "value": 1.3,
+     "cost": 220
+    },
+    {
+     "value": 1.65,
+     "cost": 560
+    },
+    {
+     "value": 2.1,
+     "cost": 1100
+    },
+    {
+     "value": 2.7,
+     "cost": 1900
+    }
+   ]
+  }
+ ]
 }
