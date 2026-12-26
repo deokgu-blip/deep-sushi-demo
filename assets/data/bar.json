@@ -112,7 +112,7 @@
   {
    "id": "keeper",
    "name": "등대지기 영호",
-   "look": 4
+   "look": 2
   },
   {
    "id": "diver",
@@ -229,14 +229,6 @@
     "kind": "guests",
     "n": 8
    }
-  },
-  {
-   "day": 15,
-   "news": {
-    "id": "night",
-    "name": "오늘부터 밤 잠수 허가",
-    "kind": "note"
-   }
   }
  ],
  "fair": {
@@ -277,6 +269,5 @@
    "boost": "swimMps",
    "n": 0.25
   }
- ],
- "nightFrom": 15
+ ]
 }

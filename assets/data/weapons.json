@@ -18,10 +18,10 @@
     {"id": "sleep", "name": "수면 작살촉", "bonus": 0, "effect": "sleep", "chance": 0.45, "weight": 2}
   ],
   "mats": [
-    {"id": "iron", "name": "고철", "weight": 5},
-    {"id": "rope", "name": "밧줄", "weight": 4},
-    {"id": "wood", "name": "나무", "weight": 4},
-    {"id": "copper", "name": "구리", "weight": 2}
+    {"id": "iron", "name": "고철", "weight": 5, "gold": 35},
+    {"id": "rope", "name": "밧줄", "weight": 4, "gold": 30},
+    {"id": "wood", "name": "나무", "weight": 4, "gold": 25},
+    {"id": "copper", "name": "구리", "weight": 2, "gold": 70}
   ],
   "craft": [
     {"id": "bat", "prints": 1, "gold": 90, "mats": {"wood": 3}},
